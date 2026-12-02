@@ -1,0 +1,154 @@
+[
+ {
+  "name": "26-sidepanel-conversation",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 3500,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "eval": "chrome.tabs.query({active:true}).then(t=>{for(const x of t)sessionStorage.setItem('aside:sidepanel-session:1:'+x.id,'ses_flights01');location.reload()})",
+    "wait": 4500
+   }
+  ]
+ },
+ {
+  "name": "27-sidepanel-conversation-dark",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 3500,
+  "colorScheme": "dark",
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "eval": "chrome.tabs.query({active:true}).then(t=>{for(const x of t)sessionStorage.setItem('aside:sidepanel-session:1:'+x.id,'ses_flights01');location.reload()})",
+    "wait": 4500
+   }
+  ]
+ },
+ {
+  "name": "28-sidepanel-approval",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 3500,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "eval": "chrome.tabs.query({active:true}).then(t=>{for(const x of t)sessionStorage.setItem('aside:sidepanel-session:1:'+x.id,'ses_approve02');location.reload()})",
+    "wait": 4500
+   }
+  ]
+ },
+ {
+  "name": "30-sidepanel-session-switcher",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 3500,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "eval": "chrome.tabs.query({active:true}).then(t=>{for(const x of t)sessionStorage.setItem('aside:sidepanel-session:1:'+x.id,'ses_flights01');location.reload()})",
+    "wait": 4500
+   },
+   {
+    "click": "button:has-text('New chat'), [aria-haspopup]"
+   }
+  ]
+ },
+ {
+  "name": "15-task-model-picker",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text(\"Medium\")"
+   }
+  ]
+ },
+ {
+  "name": "21-tasks-new-model-picker",
+  "url": "main.html#/u/1/tasks/new",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text(\"Medium\")"
+   }
+  ]
+ },
+ {
+  "name": "31-sidepanel-model-picker",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "click": "button:has-text(\"Medium\")"
+   }
+  ]
+ },
+ {
+  "name": "36-project-personalize",
+  "url": "main.html#/u/1/projects/prj_trip",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Personalize"
+   }
+  ]
+ },
+ {
+  "name": "42-tabsearch",
+  "url": "tabsearch.html",
+  "viewport": {
+   "width": 640,
+   "height": 520
+  },
+  "wait": 3500
+ },
+ {
+  "name": "43-tabsearch-query",
+  "url": "tabsearch.html",
+  "viewport": {
+   "width": 640,
+   "height": 520
+  },
+  "wait": 3000,
+  "actions": [
+   {
+    "fill": [
+     "input",
+     "lis"
+    ],
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "38-minipopup",
+  "url": "minipopup.html#/u/1/minipopup/",
+  "viewport": {
+   "width": 680,
+   "height": 260
+  },
+  "wait": 4000,
+  "actions": [
+   {
+    "fill": [
+     "[contenteditable]",
+     "Summarize this page and list the key takeaways"
+    ]
+   }
+  ]
+ }
+]

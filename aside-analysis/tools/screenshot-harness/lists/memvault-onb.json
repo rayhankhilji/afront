@@ -1,0 +1,130 @@
+[
+ {
+  "name": "10-onboarding-splash",
+  "url": "main.html#/onboarding/splash",
+  "wait": 5000
+ },
+ {
+  "name": "11-onboarding-splash-dark",
+  "url": "main.html#/onboarding/splash",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "12-onboarding-glance",
+  "url": "main.html#/onboarding/glance",
+  "wait": 5000
+ },
+ {
+  "name": "13-onboarding-import-browser",
+  "url": "main.html#/onboarding/import-browser",
+  "wait": 5000
+ },
+ {
+  "name": "14-onboarding-import-browser-dark",
+  "url": "main.html#/onboarding/import-browser",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "15-onboarding-import-password",
+  "url": "main.html#/onboarding/import-password",
+  "wait": 5000
+ },
+ {
+  "name": "16-onboarding-agents",
+  "url": "main.html#/onboarding/agents",
+  "wait": 5000
+ },
+ {
+  "name": "17-onboarding-ai",
+  "url": "main.html#/onboarding/ai",
+  "wait": 5000
+ },
+ {
+  "name": "18-onboarding-done",
+  "url": "main.html#/onboarding/done",
+  "wait": 5000
+ },
+ {
+  "name": "71-onboarding-import-password-connect",
+  "url": "main.html#/onboarding/import-password",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Connect my password manager"
+   }
+  ]
+ },
+ {
+  "name": "72-onboarding-import-browser-firefox",
+  "url": "main.html#/onboarding/import-browser",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Firefox"
+   }
+  ]
+ },
+ {
+  "name": "73-onboarding-ai-more-options",
+  "url": "main.html#/onboarding/ai",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Show more options"
+   }
+  ]
+ },
+ {
+  "name": "74-onboarding-glance-dark",
+  "url": "main.html#/onboarding/glance",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "70-onboarding-import-browser-profile-picker",
+  "url": "main.html#/onboarding/import-browser",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text('Next')",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "76-onboarding-import-browser-progress",
+  "url": "main.html#/onboarding/import-browser",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text('Next')",
+    "wait": 1500
+   },
+   {
+    "press": "Enter",
+    "wait": 1500
+   },
+   {
+    "press": "Enter",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "75-onboarding-import-browser-confirm-data",
+  "url": "main.html#/onboarding/import-browser",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text('Next')",
+    "wait": 1500
+   },
+   {
+    "press": "Enter",
+    "wait": 1500
+   }
+  ]
+ }
+]

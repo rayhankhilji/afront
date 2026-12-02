@@ -1,0 +1,474 @@
+[
+ {
+  "name": "01-tasks-card",
+  "url": "main.html#/u/1/tasks",
+  "wait": 5000
+ },
+ {
+  "name": "02-tasks-list",
+  "url": "main.html#/u/1/tasks",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=List"
+   }
+  ]
+ },
+ {
+  "name": "03-tasks-card-dark",
+  "url": "main.html#/u/1/tasks",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "04-tasks-search",
+  "url": "main.html#/u/1/tasks",
+  "wait": 5000,
+  "actions": [
+   {
+    "eval": "document.querySelectorAll('button')[document.querySelectorAll('button').length-1]&&0"
+   }
+  ]
+ },
+ {
+  "name": "05-task-transcript",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000
+ },
+ {
+  "name": "06-task-tool-steps",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Worked for"
+   },
+   {
+    "click": "text=Browsed the web"
+   }
+  ]
+ },
+ {
+  "name": "07-task-transcript-dark",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "08-task-tool-steps-dark",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "colorScheme": "dark",
+  "actions": [
+   {
+    "click": "text=Worked for"
+   },
+   {
+    "click": "text=Browsed the web"
+   }
+  ]
+ },
+ {
+  "name": "09-task-approval",
+  "url": "main.html#/u/1/tasks/ses_approve02",
+  "wait": 5000
+ },
+ {
+  "name": "10-task-approval-dark",
+  "url": "main.html#/u/1/tasks/ses_approve02",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "11-task-running",
+  "url": "main.html#/u/1/tasks/ses_running03",
+  "wait": 5000
+ },
+ {
+  "name": "12-task-routines-panel",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "[aria-label=\"Toggle pinned summary\"]"
+   }
+  ]
+ },
+ {
+  "name": "13-task-share-dialog",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "[aria-label=\"Share chat\"]"
+   }
+  ]
+ },
+ {
+  "name": "14-task-permission-menu",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "[aria-label=\"Skip confirmation\"]"
+   }
+  ]
+ },
+ {
+  "name": "15-task-model-picker",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text(\"sol\")"
+   }
+  ]
+ },
+ {
+  "name": "16-task-composer-options",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "[aria-label=\"Composer options\"]"
+   }
+  ]
+ },
+ {
+  "name": "17-task-title-menu",
+  "url": "main.html#/u/1/tasks/ses_flights01",
+  "wait": 5000,
+  "actions": [
+   {
+    "eval": "document.querySelectorAll('button,[role=button]')[3].click()"
+   }
+  ]
+ },
+ {
+  "name": "18-task-expenses",
+  "url": "main.html#/u/1/tasks/ses_exp05",
+  "wait": 5000
+ },
+ {
+  "name": "19-tasks-new",
+  "url": "main.html#/u/1/tasks/new",
+  "wait": 5000
+ },
+ {
+  "name": "20-tasks-new-dark",
+  "url": "main.html#/u/1/tasks/new",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "21-tasks-new-model-picker",
+  "url": "main.html#/u/1/tasks/new",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text(\"claude\"),button:has-text(\"sol\"),button:has-text(\"luna\")"
+   }
+  ]
+ },
+ {
+  "name": "22-tasks-new-composer-options",
+  "url": "main.html#/u/1/tasks/new",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "[aria-label=\"Composer options\"]"
+   }
+  ]
+ },
+ {
+  "name": "23-tasks-new-project-picker",
+  "url": "main.html#/u/1/tasks/new",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "button:has-text(\"Project\")"
+   }
+  ]
+ },
+ {
+  "name": "24-sidepanel-new",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  }
+ },
+ {
+  "name": "25-sidepanel-new-dark",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 5000,
+  "colorScheme": "dark",
+  "viewport": {
+   "width": 420,
+   "height": 860
+  }
+ },
+ {
+  "name": "26-sidepanel-conversation",
+  "url": "sidepanel.html#/u/1/sidepanel?sessionId=ses_flights01",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  }
+ },
+ {
+  "name": "27-sidepanel-conversation-dark",
+  "url": "sidepanel.html#/u/1/sidepanel?sessionId=ses_flights01",
+  "wait": 5000,
+  "colorScheme": "dark",
+  "viewport": {
+   "width": 420,
+   "height": 860
+  }
+ },
+ {
+  "name": "28-sidepanel-approval",
+  "url": "sidepanel.html#/u/1/sidepanel?sessionId=ses_approve02",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  }
+ },
+ {
+  "name": "29-sidepanel-running",
+  "url": "sidepanel.html#/u/1/sidepanel?sessionId=ses_running03",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  }
+ },
+ {
+  "name": "30-sidepanel-session-switcher",
+  "url": "sidepanel.html#/u/1/sidepanel?sessionId=ses_flights01",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "eval": "document.querySelectorAll('button,[role=button]')[0].click()"
+   }
+  ]
+ },
+ {
+  "name": "31-sidepanel-model-picker",
+  "url": "sidepanel.html#/u/1/sidepanel",
+  "wait": 5000,
+  "viewport": {
+   "width": 420,
+   "height": 860
+  },
+  "actions": [
+   {
+    "click": "button:has-text(\"claude\"),button:has-text(\"sol\"),button:has-text(\"luna\")"
+   }
+  ]
+ },
+ {
+  "name": "32-inbox",
+  "url": "main.html#/u/1/inbox",
+  "wait": 5000
+ },
+ {
+  "name": "33-projects",
+  "url": "main.html#/u/1/projects",
+  "wait": 5000
+ },
+ {
+  "name": "34-project-detail",
+  "url": "main.html#/u/1/projects/prj_trip",
+  "wait": 5000
+ },
+ {
+  "name": "35-project-detail-dark",
+  "url": "main.html#/u/1/projects/prj_trip",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "36-project-personalize",
+  "url": "main.html#/u/1/projects/prj_trip",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Personalize"
+   }
+  ]
+ },
+ {
+  "name": "37-project-routines",
+  "url": "main.html#/u/1/projects/prj_trip",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Routines"
+   }
+  ]
+ },
+ {
+  "name": "38-minipopup",
+  "url": "minipopup.html#/u/1/minipopup/",
+  "wait": 5000,
+  "viewport": {
+   "width": 680,
+   "height": 420
+  }
+ },
+ {
+  "name": "39-newtab",
+  "url": "newtab.html",
+  "wait": 5000
+ },
+ {
+  "name": "40-newtab-dark",
+  "url": "newtab.html",
+  "wait": 5000,
+  "colorScheme": "dark"
+ },
+ {
+  "name": "41-newtab-ask",
+  "url": "newtab.html",
+  "wait": 5000,
+  "actions": [
+   {
+    "click": "text=Ask"
+   }
+  ]
+ },
+ {
+  "name": "42-tabsearch",
+  "url": "tabsearch.html",
+  "wait": 3000,
+  "viewport": {
+   "width": 640,
+   "height": 520
+  }
+ },
+ {
+  "name": "43-tabsearch-query",
+  "url": "tabsearch.html",
+  "wait": 3000,
+  "viewport": {
+   "width": 640,
+   "height": 520
+  },
+  "actions": [
+   {
+    "fill": [
+     "input",
+     "lis"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "44-dev-liquid-glass",
+  "url": "main.html#/liquid-glass-playground",
+  "wait": 5000
+ },
+ {
+  "name": "45-dev-artifact-test",
+  "url": "main.html#/artifact-test",
+  "wait": 5000
+ },
+ {
+  "name": "46-dev-error-test",
+  "url": "main.html#/error-test",
+  "wait": 5000
+ },
+ {
+  "name": "47-overlay-lasso",
+  "url": "iframe.html#/lasso/?data=JTdCJTIyZnJhbWVJZCUyMiUzQSUyMmYxJTIyJTJDJTIyYWNjb3VudElkJTIyJTNBMSU3RA",
+  "wait": 2500,
+  "viewport": {
+   "width": 360,
+   "height": 240
+  },
+  "actions": [
+   {
+    "eval": "document.documentElement.style.setProperty('background','linear-gradient(135deg,#e8eef7,#f7efe6)','important')"
+   }
+  ]
+ },
+ {
+  "name": "48-overlay-lasso-dark",
+  "url": "iframe.html#/lasso/?data=JTdCJTIyZnJhbWVJZCUyMiUzQSUyMmYxJTIyJTJDJTIyYWNjb3VudElkJTIyJTNBMSU3RA",
+  "wait": 2500,
+  "colorScheme": "dark",
+  "viewport": {
+   "width": 360,
+   "height": 240
+  },
+  "actions": [
+   {
+    "eval": "document.documentElement.style.setProperty('background','linear-gradient(135deg,#e8eef7,#f7efe6)','important')"
+   }
+  ]
+ },
+ {
+  "name": "49-overlay-capture-toolbar",
+  "url": "iframe.html#/capture-toolbar/?data=JTdCJTIyZnJhbWVJZCUyMiUzQSUyMmYxJTIyJTdE",
+  "wait": 2500,
+  "viewport": {
+   "width": 440,
+   "height": 110
+  },
+  "actions": [
+   {
+    "eval": "document.documentElement.style.setProperty('background','linear-gradient(135deg,#e8eef7,#f7efe6)','important')"
+   }
+  ]
+ },
+ {
+  "name": "50-overlay-translate-status",
+  "url": "iframe.html#/translate-status/?data=JTdCJTIyZnJhbWVJZCUyMiUzQSUyMmYxJTIyJTdE",
+  "wait": 2500,
+  "viewport": {
+   "width": 340,
+   "height": 80
+  },
+  "actions": [
+   {
+    "eval": "document.documentElement.style.setProperty('background','linear-gradient(135deg,#e8eef7,#f7efe6)','important')"
+   }
+  ]
+ },
+ {
+  "name": "51-overlay-capture-anchor",
+  "url": "iframe.html#/capture-anchor/?data=JTdCJTIyZnJhbWVJZCUyMiUzQSUyMmYxJTIyJTJDJTIycGxhY2VtZW50JTIyJTNBJTIydG9wLWxlZnQlMjIlN0Q",
+  "wait": 2500,
+  "viewport": {
+   "width": 120,
+   "height": 80
+  },
+  "actions": [
+   {
+    "eval": "document.documentElement.style.setProperty('background','linear-gradient(135deg,#e8eef7,#f7efe6)','important')"
+   }
+  ]
+ },
+ {
+  "name": "52-overlay-selection-handle",
+  "url": "iframe.html#/selection-handle/?data=JTdCJTIyZnJhbWVJZCUyMiUzQSUyMmYxJTIyJTJDJTIyaGFuZGxlUGxhY2VtZW50JTIyJTNBJTIyYm90dG9tLXJpZ2h0JTIyJTdE",
+  "wait": 2500,
+  "viewport": {
+   "width": 120,
+   "height": 80
+  },
+  "actions": [
+   {
+    "eval": "document.documentElement.style.setProperty('background','linear-gradient(135deg,#e8eef7,#f7efe6)','important')"
+   }
+  ]
+ }
+]

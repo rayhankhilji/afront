@@ -1,0 +1,264 @@
+[
+ {
+  "name": "01-auth-sign-in",
+  "url": "main.html#/auth/sign-in"
+ },
+ {
+  "name": "02-auth-sign-in-email-entered",
+  "url": "main.html#/auth/sign-in",
+  "actions": [
+   {
+    "fill": [
+     "input[type=email], input[name=email], input",
+     "demo@example.com"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "03-auth-sign-in-dark",
+  "url": "main.html#/auth/sign-in",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "04-auth-sign-in-verify",
+  "url": "main.html#/auth/sign-in/verify?accountId=1&email=demo%40example.com&startedAt=1796238000000"
+ },
+ {
+  "name": "05-auth-sign-up",
+  "url": "main.html#/auth/sign-up"
+ },
+ {
+  "name": "06-auth-sign-up-verify-email",
+  "url": "main.html#/auth/sign-up/verify-email?accountId=1&email=demo%40example.com&startedAt=1796238000000"
+ },
+ {
+  "name": "07-auth-recovery",
+  "url": "main.html#/auth/recovery"
+ },
+ {
+  "name": "08-auth-callback-google-error",
+  "url": "main.html#/auth/callback/google"
+ },
+ {
+  "name": "09-auth-sign-up-dark",
+  "url": "main.html#/auth/sign-up",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "20-memories-files-overview",
+  "url": "main.html#/u/1/settings/memories/files?path=USER.md"
+ },
+ {
+  "name": "21-memories-file-project",
+  "url": "main.html#/u/1/settings/memories/files?path=projects%2Ftrail-atlas-launch.md"
+ },
+ {
+  "name": "22-memories-file-edit-mode",
+  "url": "main.html#/u/1/settings/memories/files?path=USER.md",
+  "actions": [
+   {
+    "click": "button:has-text('Edit')"
+   }
+  ]
+ },
+ {
+  "name": "23-memories-files-dark",
+  "url": "main.html#/u/1/settings/memories/files?path=people%2Fpriya-raman.md",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "24-memories-history",
+  "url": "main.html#/u/1/settings/memories/histories"
+ },
+ {
+  "name": "25-memories-history-dreaming",
+  "url": "main.html#/u/1/settings/memories/histories?historyEntryId=h2"
+ },
+ {
+  "name": "26-memories-history-menu",
+  "url": "main.html#/u/1/settings/memories/histories?historyEntryId=h2",
+  "actions": [
+   {
+    "click": "button[aria-label='More history actions']"
+   }
+  ]
+ },
+ {
+  "name": "27-memories-history-dark",
+  "url": "main.html#/u/1/settings/memories/histories?historyEntryId=h1",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "29-memories-configure",
+  "url": "main.html#/u/1/settings/memories/settings"
+ },
+ {
+  "name": "30-memories-context-awareness",
+  "url": "main.html#/u/1/settings/memories/context-awareness"
+ },
+ {
+  "name": "31-memories-context-awareness-dark",
+  "url": "main.html#/u/1/settings/memories/context-awareness",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "40-passwords-settings",
+  "url": "main.html#/u/1/settings/password"
+ },
+ {
+  "name": "41-passwords-settings-lower",
+  "url": "main.html#/u/1/settings/password",
+  "actions": [
+   {
+    "eval": "document.querySelectorAll('*').forEach(e=>{if(e.scrollHeight>e.clientHeight+80&&['auto','scroll'].includes(getComputedStyle(e).overflowY))e.scrollTo(0,99999)})"
+   }
+  ]
+ },
+ {
+  "name": "42-passwords-vaults-dialog",
+  "url": "main.html#/u/1/settings/password?dialog=vaults"
+ },
+ {
+  "name": "43-passwords-import-dialog",
+  "url": "main.html#/u/1/settings/password?dialog=import"
+ },
+ {
+  "name": "44-passwords-connect-external",
+  "url": "main.html#/u/1/settings/password",
+  "actions": [
+   {
+    "click": "text=Connect external password manager"
+   }
+  ]
+ },
+ {
+  "name": "45-passwords-settings-dark",
+  "url": "main.html#/u/1/settings/password",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "50-payment-use",
+  "url": "main.html#/u/1/settings/payment-use"
+ },
+ {
+  "name": "51-payment-use-cards",
+  "url": "main.html#/u/1/settings/payment-use",
+  "actions": [
+   {
+    "eval": "document.querySelectorAll('*').forEach(e=>{if(e.scrollHeight>e.clientHeight+80&&['auto','scroll'].includes(getComputedStyle(e).overflowY))e.scrollTo(0,99999)})"
+   }
+  ]
+ },
+ {
+  "name": "52-payment-use-dark",
+  "url": "main.html#/u/1/settings/payment-use",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "60-routines-settings",
+  "url": "main.html#/u/1/settings/routines"
+ },
+ {
+  "name": "61-routines-settings-dark",
+  "url": "main.html#/u/1/settings/routines",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "62-routine-edit-dialog",
+  "url": "main.html#/u/1/settings/routines?mode=edit&id=rt_gh"
+ },
+ {
+  "name": "63-routine-create-dialog",
+  "url": "main.html#/u/1/settings/routines?mode=create"
+ },
+ {
+  "name": "64-routine-edit-dialog-dark",
+  "url": "main.html#/u/1/settings/routines?mode=edit&id=rt_news",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "65-routine-detail-session",
+  "url": "main.html#/u/1/settings/routines/rt_exp"
+ },
+ {
+  "name": "32-memories-configure-retention-menu",
+  "url": "main.html#/u/1/settings/memories/settings",
+  "actions": [
+   {
+    "click": "button:has-text('Never forget')"
+   }
+  ]
+ },
+ {
+  "name": "33-memories-context-add-denylist",
+  "url": "main.html#/u/1/settings/memories/context-awareness",
+  "actions": [
+   {
+    "click": "button:has-text('Add')"
+   }
+  ]
+ },
+ {
+  "name": "46-passwords-autolock-menu",
+  "url": "main.html#/u/1/settings/password",
+  "actions": [
+   {
+    "click": "button:has-text('1 week')"
+   }
+  ]
+ },
+ {
+  "name": "47-passwords-vaults-dialog-dark",
+  "url": "main.html#/u/1/settings/password?dialog=vaults",
+  "colorScheme": "dark"
+ },
+ {
+  "name": "48-passwords-create-vault",
+  "url": "main.html#/u/1/settings/password?dialog=vaults",
+  "actions": [
+   {
+    "click": "button:has-text('Create vault')"
+   }
+  ]
+ },
+ {
+  "name": "53-payment-use-before-paying-menu",
+  "url": "main.html#/u/1/settings/payment-use",
+  "actions": [
+   {
+    "click": "button:has-text('Auto-approve under a limit')"
+   }
+  ]
+ },
+ {
+  "name": "67-routine-create-filled",
+  "url": "main.html#/u/1/settings/routines?mode=create",
+  "actions": [
+   {
+    "fill": [
+     "input[placeholder='Routine name']",
+     "Weekly grocery order"
+    ]
+   },
+   {
+    "fill": [
+     "[contenteditable='true']",
+     "Every Sunday, build a grocery list from my saved recipes and add it to a cart on example-grocer.com. Do not check out."
+    ]
+   }
+  ]
+ },
+ {
+  "name": "68-routine-row-menu",
+  "url": "main.html#/u/1/settings/routines",
+  "actions": [
+   {
+    "hover": "text=Morning news briefing"
+   },
+   {
+    "click": "[aria-label*='menu' i], [aria-label*='more' i]"
+   }
+  ]
+ }
+]

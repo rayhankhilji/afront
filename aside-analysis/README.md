@@ -2,9 +2,11 @@
 
 Target: **Aside Browser 1.0.1125.1** for macOS arm64 (components 1.26.1124.1745). Aside's own public download API served the build on 2026-12-02 (`GET https://aside.com/api/download/macos?arch=arm64` redirects to `releases.aside.com/dev-updater/Aside-1.0.1125.1-arm64.dmg`). The 11 MB Windows x64 installer stub was also examined.
 
-Method: static analysis only. Nothing from Aside was executed, signed into, or sent network traffic. The tools were REA (this repository, `node scripts/rea.mjs`), two small helpers written for this job (`tools/udif.py` decodes the LZMA DMG and `tools/pak.py` unpacks Chromium `.pak` files), 7-Zip for APFS, prettier, `strings`, and a lot of reading. Six parallel agents (4 Sonnet, 2 Haiku) did the deep dives. Their full reports, with `file:line` evidence lists, are in [`findings/`](findings/). The orchestrator re-checked every headline claim below against the source before including it.
+Method: static analysis. Nothing from Aside was signed into or sent network traffic. The only Aside code that ran is the web UI of its bundled agent extension, used for the [screenshots](screenshots/README.md). It ran in a Chromium with the internet blocked, against a local stand-in that served fictional data. No native binary, daemon or CLI was run. The tools were REA (this repository, `node scripts/rea.mjs`), two small helpers written for this job (`tools/udif.py` decodes the LZMA DMG and `tools/pak.py` unpacks Chromium `.pak` files), 7-Zip for APFS, prettier, `strings`, and a lot of reading. Six parallel agents (4 Sonnet, 2 Haiku) did the deep dives. Their full reports, with `file:line` evidence lists, are in [`findings/`](findings/). The orchestrator re-checked every headline claim below against the source before including it.
 
 **Round 2** split the whole app into pieces small enough for REA and fed it the parts the download lacked: the `aside` CLI and the memory-engine catalog. Eight more agents (5 Sonnet, 3 Haiku) then wrote per-component dossiers. [Section 10](#10-round-2-the-whole-app-piece-by-piece) summarises them, and it supersedes earlier sections where the two disagree.
+
+**Screenshots:** [`screenshots/`](screenshots/README.md) has 148 captioned screenshots of Aside's screens, with fictional data. They cover tasks, the sidepanel, new tab, every settings page, onboarding, memory, passwords, payments and routines, plus dark-mode versions and open menus and dialogs.
 
 Labels:
 - **CONFIRMED**: code or binary content was seen doing it.

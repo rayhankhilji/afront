@@ -1,0 +1,476 @@
+[
+ {
+  "name": "01-general",
+  "url": "main.html#/u/1/settings/general",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "02-appearance",
+  "url": "main.html#/u/1/settings/appearance",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "03-account",
+  "url": "main.html#/u/1/settings/account",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "04-billing",
+  "url": "main.html#/u/1/settings/billing",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "05-privacy",
+  "url": "main.html#/u/1/settings/privacy",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "06-agents",
+  "url": "main.html#/u/1/settings/agents",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "07-projects",
+  "url": "main.html#/u/1/settings/projects",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "08-model",
+  "url": "main.html#/u/1/settings/model",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6500
+ },
+ {
+  "name": "09-plugins-mcps",
+  "url": "main.html#/u/1/settings/plugins/mcps",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6500
+ },
+ {
+  "name": "10-plugins-skills",
+  "url": "main.html#/u/1/settings/plugins/skills",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "11-channels",
+  "url": "main.html#/u/1/settings/channels",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6500
+ },
+ {
+  "name": "12-developers",
+  "url": "main.html#/u/1/settings/developers",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "13-mini-popup",
+  "url": "main.html#/u/1/settings/mini-popup",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "14-lasso",
+  "url": "main.html#/u/1/settings/lasso",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "15-archived-chats",
+  "url": "main.html#/u/1/settings/archived-chats",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "16-communication",
+  "url": "main.html#/u/1/settings/communication",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "17-statistics",
+  "url": "main.html#/u/1/settings/statistics",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6500
+ },
+ {
+  "name": "18-experimental",
+  "url": "main.html#/u/1/settings/experimental",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "19-experimental-detect-tools",
+  "url": "main.html#/u/1/settings/experimental/detect-tools",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  }
+ },
+ {
+  "name": "20-dark-appearance",
+  "url": "main.html#/u/1/settings/appearance",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [],
+  "colorScheme": "dark"
+ },
+ {
+  "name": "21-dark-model",
+  "url": "main.html#/u/1/settings/model",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [],
+  "colorScheme": "dark",
+  "wait": 6500
+ },
+ {
+  "name": "22-dark-mcps",
+  "url": "main.html#/u/1/settings/plugins/mcps",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [],
+  "colorScheme": "dark",
+  "wait": 6000
+ },
+ {
+  "name": "23-dark-billing",
+  "url": "main.html#/u/1/settings/billing",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [],
+  "colorScheme": "dark"
+ },
+ {
+  "name": "24-dark-statistics",
+  "url": "main.html#/u/1/settings/statistics",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [],
+  "colorScheme": "dark",
+  "wait": 6000
+ },
+ {
+  "name": "25-dark-developers",
+  "url": "main.html#/u/1/settings/developers",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [],
+  "colorScheme": "dark"
+ },
+ {
+  "name": "26-appearance-theme-menu",
+  "url": "main.html#/u/1/settings/appearance",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=System"
+   }
+  ]
+ },
+ {
+  "name": "28-model-picker-open",
+  "url": "main.html#/u/1/settings/model",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Sonnet 4.5 >> nth=0"
+   }
+  ],
+  "wait": 6500
+ },
+ {
+  "name": "29-model-connect-provider-menu",
+  "url": "main.html#/u/1/settings/model",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Connect"
+   }
+  ],
+  "wait": 6500
+ },
+ {
+  "name": "30-account-delete-confirm",
+  "url": "main.html#/u/1/settings/account",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "button:has-text('Delete')"
+   }
+  ]
+ },
+ {
+  "name": "31-account-signout-device-confirm",
+  "url": "main.html#/u/1/settings/account",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "[aria-haspopup='menu'] >> nth=1"
+   },
+   {
+    "click": "text=Sign out device"
+   }
+  ]
+ },
+ {
+  "name": "32-billing-adjust-plan",
+  "url": "main.html#/u/1/settings/billing",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Adjust plan"
+   }
+  ]
+ },
+ {
+  "name": "33-billing-buy-credits",
+  "url": "main.html#/u/1/settings/billing",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Buy credits"
+   }
+  ]
+ },
+ {
+  "name": "34-channels-add-menu",
+  "url": "main.html#/u/1/settings/channels",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Add"
+   }
+  ],
+  "wait": 6000
+ },
+ {
+  "name": "35-skill-detail",
+  "url": "main.html#/u/1/settings/plugins/skills",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Research"
+   }
+  ],
+  "wait": 5000
+ },
+ {
+  "name": "36-lasso-add-shortcut",
+  "url": "main.html#/u/1/settings/lasso",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Add shortcut >> nth=0"
+   }
+  ]
+ },
+ {
+  "name": "37-projects-create-dialog",
+  "url": "main.html#/u/1/settings/projects",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Create"
+   },
+   {
+    "fill": [
+     "input[type=text],input:not([type])",
+     "Weekend Trip Planner"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "38-developers-add-skill-menu",
+  "url": "main.html#/u/1/settings/developers",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=Add skill to"
+   }
+  ]
+ },
+ {
+  "name": "39-agents-notifications-menu",
+  "url": "main.html#/u/1/settings/agents",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "actions": [
+   {
+    "click": "text=2 categories"
+   }
+  ]
+ },
+ {
+  "name": "40-mcpx-server-menu",
+  "url": "main.html#/u/1/settings/plugins/mcps",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6000,
+  "actions": [
+   {
+    "click": "text=docs-search >> xpath=../../.. >> button[aria-haspopup=menu]",
+    "wait": 1200
+   }
+  ]
+ },
+ {
+  "name": "41-mcpx-edit-server-dialog",
+  "url": "main.html#/u/1/settings/plugins/mcps",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6000,
+  "actions": [
+   {
+    "click": "text=github >> xpath=../../.. >> button[aria-haspopup=menu]",
+    "wait": 900
+   },
+   {
+    "click": "[role=menuitem]:has-text('Edit')",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "42-mcpx-view-tools",
+  "url": "main.html#/u/1/settings/plugins/mcps",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6000,
+  "actions": [
+   {
+    "click": "text=github >> xpath=../../.. >> button[aria-haspopup=menu]",
+    "wait": 900
+   },
+   {
+    "click": "[role=menuitem]:has-text('View tools')",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "43-mcpx-view-tools-dark",
+  "url": "main.html#/u/1/settings/plugins/mcps",
+  "viewport": {
+   "width": 1280,
+   "height": 1100
+  },
+  "wait": 6000,
+  "colorScheme": "dark",
+  "actions": [
+   {
+    "click": "text=github >> xpath=../../.. >> button[aria-haspopup=menu]",
+    "wait": 900
+   },
+   {
+    "click": "[role=menuitem]:has-text('View tools')",
+    "wait": 1500
+   }
+  ]
+ }
+]
