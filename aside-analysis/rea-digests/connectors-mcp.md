@@ -1,0 +1,264 @@
+# REA digest: connectors-mcp
+
+Evidence `connectors-mcp.evidence.json`; parsed 53 files, 61646 AST nodes, parse failures 0.
+
+Semantic node counts: expression 34272, call-site 4759, property-slot 2662, binding 2322, literal 1495, parameter 1395, function 1295, return-site 1107, task 435, boundary 80, module 53, promise 52, event 28, listener 25, request 13, timer 10, response 10
+
+## boundary (80)
+
+- `1124-esm-store_3.mjs:23` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1124-esm-store_3.mjs:37` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1124-esm-store_3.mjs:47` parse boundary_kind="parse", field="parse", method="parse"
+- `1248-esm-store_2.mjs:24` parse boundary_kind="parse", field="parse", method="parse"
+- `1253-esm-store_1.mjs:1022` String boundary_kind="coerce", field="String", method="String"
+- `1253-esm-store_1.mjs:1169` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:1187` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1253-esm-store_1.mjs:1207` String boundary_kind="coerce", field="String", method="String"
+- `1253-esm-store_1.mjs:1209` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:1225` String boundary_kind="coerce", field="String", method="String"
+- `1253-esm-store_1.mjs:1256` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:151` parse boundary_kind="parse", field="parse", method="parse"
+- `1253-esm-store_1.mjs:164` parse boundary_kind="parse", field="parse", method="parse"
+- `1253-esm-store_1.mjs:295` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:31` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:328` String boundary_kind="coerce", field="String", method="String"
+- `1253-esm-store_1.mjs:343` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:354` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:357` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:712` Number boundary_kind="coerce", field="Number", method="Number"
+- `1253-esm-store_1.mjs:927` parse boundary_kind="parse", field="parse", method="parse"
+- `1253-esm-store_1.mjs:954` Number boundary_kind="coerce", field="Number", method="Number"
+- `2284-esm-jsonrpc.mjs:6` String boundary_kind="coerce", field="String", method="String"
+- `2289-esm-lines.mjs:50` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2303-esm-stdio.mjs:6` String boundary_kind="coerce", field="String", method="String"
+- `2304-esm-streamable_http.mjs:223` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2304-esm-streamable_http.mjs:306` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2304-esm-streamable_http.mjs:42` Number boundary_kind="coerce", field="Number", method="Number"
+- `2308-esm-discovery.mjs:102` String boundary_kind="coerce", field="String", method="String"
+- `2308-esm-discovery.mjs:77` String boundary_kind="coerce", field="String", method="String"
+- `2309-esm-flow.mjs:126` String boundary_kind="coerce", field="String", method="String"
+- `2309-esm-flow.mjs:183` String boundary_kind="coerce", field="String", method="String"
+- `2309-esm-flow.mjs:67` String boundary_kind="coerce", field="String", method="String"
+- `2309-esm-flow.mjs:91` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2315-esm-oauth_provider.mjs:37` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2315-esm-oauth_provider.mjs:37` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2315-esm-oauth_provider.mjs:51` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2315-esm-oauth_provider.mjs:51` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2665-esm-gmail.mjs:127` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2665-esm-gmail.mjs:383` String boundary_kind="coerce", field="String", method="String"
+- `2665-esm-gmail.mjs:63` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2666-esm-google_accounts.mjs:57` parseInt boundary_kind="coerce", field="parseInt", method="parseInt"
+- `2668-esm-google_docs.mjs:5` Number boundary_kind="coerce", field="Number", method="Number"
+- `2668-esm-google_docs.mjs:9` Number boundary_kind="coerce", field="Number", method="Number"
+- `2670-esm-google_sheets.mjs:25` Number boundary_kind="coerce", field="Number", method="Number"
+- `2670-esm-google_sheets.mjs:29` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2670-esm-google_sheets.mjs:322` String boundary_kind="coerce", field="String", method="String"
+- `2670-esm-google_sheets.mjs:331` String boundary_kind="coerce", field="String", method="String"
+- `2670-esm-google_sheets.mjs:436` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2670-esm-google_sheets.mjs:441` String boundary_kind="coerce", field="String", method="String"
+- `2670-esm-google_sheets.mjs:443` String boundary_kind="coerce", field="String", method="String"
+- `2670-esm-google_sheets.mjs:59` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2670-esm-google_sheets.mjs:602` String boundary_kind="coerce", field="String", method="String"
+- `2670-esm-google_sheets.mjs:63` String boundary_kind="coerce", field="String", method="String"
+- `2672-esm-image_search.mjs:81` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2673-esm-imagegen.mjs:29` parse boundary_kind="parse", field="parse", method="parse"
+- `2674-esm-linkedin.mjs:46` Number boundary_kind="coerce", field="Number", method="Number"
+- `2674-esm-linkedin.mjs:895` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2682-esm-collection.mjs:377` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `2682-esm-collection.mjs:377` parseInt boundary_kind="coerce", field="parseInt", method="parseInt"
+- `2682-esm-collection.mjs:423` String boundary_kind="coerce", field="String", method="String"
+- `2682-esm-collection.mjs:428` String boundary_kind="coerce", field="String", method="String"
+- `2682-esm-collection.mjs:72` String boundary_kind="coerce", field="String", method="String"
+- `2683-esm-monitor.mjs:9` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2689-esm-notion.mjs:66` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2751-esm-x.mjs:106` Number boundary_kind="coerce", field="Number", method="Number"
+- `2751-esm-x.mjs:146` Number boundary_kind="coerce", field="Number", method="Number"
+- `2751-esm-x.mjs:435` String boundary_kind="coerce", field="String", method="String"
+- `2751-esm-x.mjs:44` Number boundary_kind="coerce", field="Number", method="Number"
+- `2751-esm-x.mjs:620` String boundary_kind="coerce", field="String", method="String"
+- `2753-esm-youtube.mjs:111` String boundary_kind="coerce", field="String", method="String"
+- `2753-esm-youtube.mjs:112` String boundary_kind="coerce", field="String", method="String"
+- `2753-esm-youtube.mjs:123` Number boundary_kind="coerce", field="Number", method="Number"
+
+## event (28)
+
+- `0208-cjs-connection_1.mjs` error event_name="error"
+- `0208-cjs-connection_1.mjs` data event_name="data"
+- `0208-cjs-connection_1.mjs` close event_name="close"
+- `1253-esm-store_1.mjs` event event_name="session:updated"
+- `1253-esm-store_1.mjs` event event_name="routine:changed"
+- `1253-esm-store_1.mjs` event event_name="message:added"
+- `1253-esm-store_1.mjs` event event_name="session:status-changed"
+- `1253-esm-store_1.mjs` event event_name="session:created"
+- `1253-esm-store_1.mjs` event event_name="session:tabs-updated"
+- `1253-esm-store_1.mjs` event event_name="session:deleted"
+- `2303-esm-stdio.mjs` spawn event_name="spawn"
+- `2303-esm-stdio.mjs` close event_name="close"
+- `2303-esm-stdio.mjs` error event_name="error"
+- `2303-esm-stdio.mjs` data event_name="data"
+- `2303-esm-stdio.mjs` exit event_name="exit"
+- `2665-esm-gmail.mjs` event event_name="Network.requestWillBeSent"
+- `3002-cjs-connection__2.mjs` error event_name="error"
+- `3002-cjs-connection__2.mjs` data event_name="data"
+- `3002-cjs-connection__2.mjs` close event_name="close"
+
+## listener (25)
+
+- `0208-cjs-connection_1.mjs:100` on:close event_name="close", method="on"
+- `0208-cjs-connection_1.mjs:101` on:error event_name="error", method="on"
+- `0208-cjs-connection_1.mjs:99` on:data event_name="data", method="on"
+- `2303-esm-stdio.mjs:100` off:spawn event_name="spawn", method="off"
+- `2303-esm-stdio.mjs:102` once:error event_name="error", method="once"
+- `2303-esm-stdio.mjs:102` once:spawn event_name="spawn", method="once"
+- `2303-esm-stdio.mjs:104` on:error event_name="error", method="on"
+- `2303-esm-stdio.mjs:131` once:close event_name="close", method="once"
+- `2303-esm-stdio.mjs:21` once:exit event_name="exit", method="once"
+- `2303-esm-stdio.mjs:6` on:error event_name="error", method="on"
+- `2303-esm-stdio.mjs:84` once:close event_name="close", method="once"
+- `2303-esm-stdio.mjs:85` on:data event_name="data", method="on"
+- `2303-esm-stdio.mjs:86` on:error event_name="error", method="on"
+- `2303-esm-stdio.mjs:87` on:error event_name="error", method="on"
+- `2303-esm-stdio.mjs:90` on:data event_name="data", method="on"
+- `2303-esm-stdio.mjs:91` on:error event_name="error", method="on"
+- `2303-esm-stdio.mjs:92` on:close event_name="close", method="on"
+- `2303-esm-stdio.mjs:97` off:error event_name="error", method="off"
+- `2665-esm-gmail.mjs:287` on:listener event_name="Network.requestWillBeSent", method="on"
+- `3002-cjs-connection__2.mjs:122` off:close event_name="close", method="off"
+- `3002-cjs-connection__2.mjs:122` off:error event_name="error", method="off"
+- `3002-cjs-connection__2.mjs:122` off:data event_name="data", method="off"
+- `3002-cjs-connection__2.mjs:88` on:data event_name="data", method="on"
+- `3002-cjs-connection__2.mjs:89` on:close event_name="close", method="on"
+- `3002-cjs-connection__2.mjs:90` on:error event_name="error", method="on"
+
+## request (13)
+
+- `2665-esm-gmail.mjs:436` fetch method="fetch", operation_kind="request"
+- `2665-esm-gmail.mjs:454` fetch method="fetch", operation_kind="request"
+- `2666-esm-google_accounts.mjs:35` fetch method="fetch", operation_kind="request"
+- `2668-esm-google_docs.mjs:104` fetch method="fetch", operation_kind="request"
+- `2669-esm-google_people.mjs:89` fetch method="fetch", operation_kind="request"
+- `2670-esm-google_sheets.mjs:761` fetch method="fetch", operation_kind="request"
+- `2674-esm-linkedin.mjs:884` fetch method="fetch", operation_kind="request"
+- `2683-esm-monitor.mjs:40` fetch method="fetch", operation_kind="request"
+- `2683-esm-monitor.mjs:70` fetch method="fetch", operation_kind="request"
+- `2683-esm-monitor.mjs:76` fetch method="fetch", operation_kind="request"
+- `2751-esm-x.mjs:606` fetch method="fetch", operation_kind="request"
+- `2753-esm-youtube.mjs:243` fetch method="fetch", operation_kind="request"
+- `2753-esm-youtube.mjs:5` fetch method="fetch", operation_kind="request"
+
+## response (10)
+
+- `2665-esm-gmail.mjs:446` arrayBuffer method="arrayBuffer", operation_kind="response-consumer"
+- `2665-esm-gmail.mjs:460` text method="text", operation_kind="response-consumer"
+- `2666-esm-google_accounts.mjs:40` text method="text", operation_kind="response-consumer"
+- `2668-esm-google_docs.mjs:110` text method="text", operation_kind="response-consumer"
+- `2669-esm-google_people.mjs:105` json method="json", operation_kind="response-consumer"
+- `2670-esm-google_sheets.mjs:766` text method="text", operation_kind="response-consumer"
+- `2674-esm-linkedin.mjs:893` text method="text", operation_kind="response-consumer"
+- `2683-esm-monitor.mjs:78` text method="text", operation_kind="response-consumer"
+- `2753-esm-youtube.mjs:18` text method="text", operation_kind="response-consumer"
+- `2753-esm-youtube.mjs:19` json method="json", operation_kind="response-consumer"
+
+## timer (10)
+
+- `2303-esm-stdio.mjs:136` setTimeout method="setTimeout"
+- `2303-esm-stdio.mjs:137` setTimeout method="setTimeout"
+- `2304-esm-streamable_http.mjs:421` setTimeout method="setTimeout"
+- `2319-esm-connection.mjs:76` setTimeout method="setTimeout"
+- `2665-esm-gmail.mjs:280` setTimeout delay_milliseconds=8000, method="setTimeout"
+- `2680-esm-block.mjs:408` setTimeout delay_milliseconds=250, method="setTimeout"
+- `2683-esm-monitor.mjs:126` setTimeout delay_milliseconds=1000, method="setTimeout"
+- `2683-esm-monitor.mjs:85` setTimeout delay_milliseconds=100, method="setTimeout"
+- `2686-esm-transport.mjs:3` setTimeout method="setTimeout"
+- `2751-esm-x.mjs:625` setTimeout method="setTimeout"
+
+## application-graph endpoints (88)
+
+- candidate format.display_source (confidence low)
+- candidate discussions (confidence low)
+- literal partial {'start': {'line': 243, 'column': 33}, 'end': {'line': 243, 'column': 104}} dn (confidence exact)
+- candidate properties.description (confidence low)
+- candidate family_name (confidence low)
+- candidate properties.checked (confidence low)
+- candidate format.code_wrap (confidence low)
+- candidate text (confidence low)
+- candidate format.block_height (confidence low)
+- literal partial {'start': {'line': 606, 'column': 18}, 'end': {'line': 606, 'column': 68}} dn (confidence exact)
+- candidate query.group_by (confidence low)
+- candidate syncRecordValues (confidence low)
+- candidate permission (confidence low)
+- candidate loadPageChunk (confidence low)
+- candidate deleteBlocks (confidence low)
+- candidate discussion (confidence low)
+- candidate alive (confidence low)
+- candidate email (confidence low)
+- candidate getTasks (confidence low)
+- candidate getPublicPageData (confidence low)
+- candidate parent_id (confidence low)
+- candidate properties.source (confidence low)
+- candidate comment (confidence low)
+- candidate format.page_cover (confidence low)
+- candidate getSpaces (confidence low)
+- candidate properties.title (confidence low)
+- candidate cover (confidence low)
+- candidate version (confidence low)
+- candidate discussion (confidence low)
+- candidate parent_id (confidence low)
+- candidate file_ids.0 (confidence low)
+- candidate properties.language (confidence low)
+- candidate mcp (confidence low)
+- candidate format.bookmark_cover (confidence low)
+- candidate permissions (confidence low)
+- candidate format.block_page_width (confidence low)
+- candidate query (confidence low)
+- literal partial {'start': {'line': 70, 'column': 16}, 'end': {'line': 70, 'column': 68}} Xn (confidence exact)
+- candidate type (confidence low)
+- candidate created_by_id (confidence low)
+- candidate parent_id (confidence low)
+- candidate is_template (confidence low)
+- candidate setBookmarkMetadata (confidence low)
+- literal partial {'start': {'line': 76, 'column': 27}, 'end': {'line': 76, 'column': 92}} Xn (confidence exact)
+- literal partial {'start': {'line': 104, 'column': 25}, 'end': {'line': 108, 'column': 12}} dn (confidence exact)
+- candidate space_id (confidence low)
+- candidate properties.caption (confidence low)
+- literal partial {'start': {'line': 454, 'column': 23}, 'end': {'line': 459, 'column': 14}} `https://mail.google.com/sync/u/${dn}/i/${Xn}?hl=en&rt=r&pt=ji` (confidence exact)
+- candidate parent_table (confidence low)
+- candidate properties.size (confidence low)
+- candidate collection_id (confidence low)
+- candidate type (confidence low)
+- candidate view_ids (confidence low)
+- candidate resolved (confidence low)
+- candidate format.bookmark_icon (confidence low)
+- literal partial {'start': {'line': 761, 'column': 25}, 'end': {'line': 764, 'column': 12}} ei (confidence exact)
+- candidate format.page_icon (confidence low)
+- candidate name (confidence low)
+- candidate parent_table (confidence low)
+- literal partial {'start': {'line': 436, 'column': 23}, 'end': {'line': 444, 'column': 14}} ri (confidence exact)
+- candidate enqueueTask (confidence low)
+- literal partial {'start': {'line': 35, 'column': 25}, 'end': {'line': 39, 'column': 14}} dn (confidence exact)
+- candidate queryCollection (confidence low)
+- literal partial {'start': {'line': 40, 'column': 49}, 'end': {'line': 40, 'column': 75}} dn (confidence exact)
+- literal partial {'start': {'line': 89, 'column': 23}, 'end': {'line': 103, 'column': 14}} PEOPLE_RPC_URL (confidence exact)
+- literal partial {'start': {'line': 884, 'column': 25}, 'end': {'line': 889, 'column': 12}} new URL(dn, API_BASE_URL) (confidence exact)
+- candidate locale (confidence low)
+- literal partial {'start': {'line': 5, 'column': 15}, 'end': {'line': 17, 'column': 5}} value-sha256:672bf50226ffc9ce8d4e0eb40435221e84c3d83e0086673cdf8ab5a0d678fa4f (confidence exact)
+- candidate domain (confidence low)
+- candidate space_id (confidence low)
+- candidate format.column_ratio (confidence low)
+- candidate defaultPermissionMode (confidence low)
+- candidate properties.link (confidence low)
+- candidate getUploadFileUrl (confidence low)
+- candidate content (confidence low)
+- candidate given_name (confidence low)
+- candidate getBacklinksForBlockInitial (confidence low)
+- candidate format.block_width (confidence low)
+- candidate time_zone (confidence low)
+- candidate comments (confidence low)
+- candidate description (confidence low)
+- candidate schema (confidence low)
+- candidate format.block_locked (confidence low)
+- candidate name (confidence low)
+- candidate format.block_color (confidence low)
+- candidate format.block_full_width (confidence low)
+- candidate page_sort (confidence low)
+- candidate icon (confidence low)

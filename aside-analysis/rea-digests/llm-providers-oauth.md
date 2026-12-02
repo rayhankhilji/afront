@@ -1,0 +1,298 @@
+# REA digest: llm-providers-oauth
+
+Evidence `llm-providers-oauth.evidence.json`; parsed 214 files, 263852 AST nodes, parse failures 0.
+
+Semantic node counts: expression 79584, call-site 7694, literal 7617, property-slot 5068, binding 4222, parameter 2442, function 2148, return-site 2126, task 548, module 214, promise 173, boundary 112, request 32, response 28, timer 12, listener 9, config-source 7, event 6
+
+## boundary (112)
+
+- `0805-esm-model_operations.mjs:30` String boundary_kind="coerce", field="String", method="String"
+- `0805-esm-model_operations.mjs:41` String boundary_kind="coerce", field="String", method="String"
+- `1218-esm-oauth_refresh_error.mjs:10` Number boundary_kind="coerce", field="Number", method="Number"
+- `1218-esm-oauth_refresh_error.mjs:8` String boundary_kind="coerce", field="String", method="String"
+- `1336-esm-model_fast_mode.mjs:6` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1737-esm-provider_retry.mjs:35` parse boundary_kind="parse", field="parse", method="parse"
+- `1739-esm-constrained_sampling.mjs:134` String boundary_kind="coerce", field="String", method="String"
+- `1743-esm-openai_completions.mjs:137` parse boundary_kind="parse", field="parse", method="parse"
+- `1743-esm-openai_completions.mjs:510` parse boundary_kind="parse", field="parse", method="parse"
+- `1743-esm-openai_completions.mjs:61` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1743-esm-openai_completions.mjs:70` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1743-esm-openai_completions.mjs:823` String boundary_kind="coerce", field="String", method="String"
+- `1819-esm-credential_chain.mjs:100` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1976-esm-anthropic_messages.mjs:175` String boundary_kind="coerce", field="String", method="String"
+- `1981-esm-openai_responses_shared.mjs:10` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1981-esm-openai_responses_shared.mjs:145` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1981-esm-openai_responses_shared.mjs:298` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1994-esm-cloudflare_workers_ai_system_one.mjs:33` String boundary_kind="coerce", field="String", method="String"
+- `2065-cjs-oauth2client.mjs:368` Number boundary_kind="coerce", field="Number", method="Number"
+- `2065-cjs-oauth2client.mjs:419` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2065-cjs-oauth2client.mjs:425` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2065-cjs-oauth2client.mjs:437` Number boundary_kind="coerce", field="Number", method="Number"
+- `2065-cjs-oauth2client.mjs:439` Number boundary_kind="coerce", field="Number", method="Number"
+- `2109-esm-google_shared.mjs:12` String boundary_kind="coerce", field="String", method="String"
+- `2124-esm-mistral_conversations.mjs:221` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2124-esm-mistral_conversations.mjs:60` String boundary_kind="coerce", field="String", method="String"
+- `2124-esm-mistral_conversations.mjs:62` String boundary_kind="coerce", field="String", method="String"
+- `2133-esm-openai_codex_images.mjs:30` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2136-esm-openai_codex_responses.mjs:25` Number boundary_kind="coerce", field="Number", method="Number"
+- `2136-esm-openai_codex_responses.mjs:282` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2136-esm-openai_codex_responses.mjs:30` Number boundary_kind="coerce", field="Number", method="Number"
+- `2136-esm-openai_codex_responses.mjs:32` parse boundary_kind="parse", field="parse", method="parse"
+- `2136-esm-openai_codex_responses.mjs:415` String boundary_kind="coerce", field="String", method="String"
+- `2136-esm-openai_codex_responses.mjs:57` String boundary_kind="coerce", field="String", method="String"
+- `2136-esm-openai_codex_responses.mjs:574` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2136-esm-openai_codex_responses.mjs:727` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2136-esm-openai_codex_responses.mjs:748` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2136-esm-openai_codex_responses.mjs:996` String boundary_kind="coerce", field="String", method="String"
+- `2146-esm-openrouter_api.mjs:4` Number boundary_kind="coerce", field="Number", method="Number"
+- `2151-esm-pi_messages.mjs:178` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2151-esm-pi_messages.mjs:190` String boundary_kind="coerce", field="String", method="String"
+- `2151-esm-pi_messages.mjs:4` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2176-esm-api_error.mjs:13` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2177-esm-api_client.mjs:118` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2177-esm-api_client.mjs:144` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2177-esm-api_client.mjs:31` String boundary_kind="coerce", field="String", method="String"
+- `2177-esm-api_client.mjs:77` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2177-esm-api_client.mjs:89` parse boundary_kind="parse", field="parse", method="parse"
+- `2179-esm-refresh_backoff.mjs:18` String boundary_kind="coerce", field="String", method="String"
+- `2180-esm-session_state.mjs:32` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2183-esm-callback_server.mjs:55` String boundary_kind="coerce", field="String", method="String"
+- `2183-esm-callback_server.mjs:92` String boundary_kind="coerce", field="String", method="String"
+- `2185-esm-anthropic.mjs:175` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2185-esm-anthropic.mjs:25` String boundary_kind="coerce", field="String", method="String"
+- `2185-esm-anthropic.mjs:31` String boundary_kind="coerce", field="String", method="String"
+- `2185-esm-anthropic.mjs:66` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2189-esm-github_copilot_1.mjs:65` parse boundary_kind="parse", field="parse", method="parse"
+- `2193-esm-openai_codex.mjs:101` Number boundary_kind="coerce", field="Number", method="Number"
+- `2193-esm-openai_codex.mjs:128` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2193-esm-openai_codex.mjs:32` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2193-esm-openai_codex.mjs:81` String boundary_kind="coerce", field="String", method="String"
+- `2195-esm-radius.mjs:15` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2195-esm-radius.mjs:223` String boundary_kind="coerce", field="String", method="String"
+- `2198-esm-model_recency.mjs:34` parse boundary_kind="parse", field="parse", method="parse"
+- `2198-esm-model_recency.mjs:47` Number boundary_kind="coerce", field="Number", method="Number"
+- `2198-esm-model_recency.mjs:56` parse boundary_kind="parse", field="parse", method="parse"
+- `2199-esm-ai_gateway_models.mjs:282` Number boundary_kind="coerce", field="Number", method="Number"
+- `2200-esm-claude_code_auth.mjs:25` String boundary_kind="coerce", field="String", method="String"
+- `2200-esm-claude_code_auth.mjs:68` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2200-esm-claude_code_auth.mjs:68` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2208-esm-claude_fast_mode_access.mjs:17` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2209-esm-claude.mjs:124` String boundary_kind="coerce", field="String", method="String"
+- `2209-esm-claude.mjs:138` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2209-esm-claude.mjs:139` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2209-esm-claude.mjs:77` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2217-esm-claude_code_usage.mjs:13` parse boundary_kind="parse", field="parse", method="parse"
+- `2218-esm-claude_code_oauth.mjs:187` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2218-esm-claude_code_oauth.mjs:193` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2218-esm-claude_code_oauth.mjs:199` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2220-esm-vercel_token_pass_oauth.mjs:11` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2220-esm-vercel_token_pass_oauth.mjs:145` String boundary_kind="coerce", field="String", method="String"
+- `2220-esm-vercel_token_pass_oauth.mjs:154` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2220-esm-vercel_token_pass_oauth.mjs:18` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2220-esm-vercel_token_pass_oauth.mjs:182` parse boundary_kind="parse", field="parse", method="parse"
+- `2220-esm-vercel_token_pass_oauth.mjs:81` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:206` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:257` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:258` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2264-esm-models_json.mjs:292` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:327` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:331` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:332` parse boundary_kind="parse", field="parse", method="parse"
+- `2264-esm-models_json.mjs:337` parse boundary_kind="parse", field="parse", method="parse"
+- `2265-esm-openrouter_models.mjs:130` Number boundary_kind="coerce", field="Number", method="Number"
+- `2265-esm-openrouter_models.mjs:139` parse boundary_kind="parse", field="parse", method="parse"
+- `2266-esm-claude_model_access.mjs:129` parse boundary_kind="parse", field="parse", method="parse"
+- `2266-esm-claude_model_access.mjs:41` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2268-esm-kimi_code_usage.mjs:12` parse boundary_kind="parse", field="parse", method="parse"
+- `2268-esm-kimi_code_usage.mjs:60` Number boundary_kind="coerce", field="Number", method="Number"
+- `2269-esm-web_oauth.mjs:11` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2270-esm-model_catalog.mjs:31` parse boundary_kind="parse", field="parse", method="parse"
+- `2270-esm-model_catalog.mjs:64` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2271-esm-xai_grok_oauth_usage.mjs:13` parse boundary_kind="parse", field="parse", method="parse"
+- `2275-esm-oauth_flow_manager.mjs:122` Number boundary_kind="coerce", field="Number", method="Number"
+- `2275-esm-oauth_flow_manager.mjs:14` String boundary_kind="coerce", field="String", method="String"
+- `2275-esm-oauth_flow_manager.mjs:17` String boundary_kind="coerce", field="String", method="String"
+- `2315-esm-oauth_provider.mjs:37` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2315-esm-oauth_provider.mjs:37` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2315-esm-oauth_provider.mjs:51` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2315-esm-oauth_provider.mjs:51` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+
+## config-source (7)
+
+- `1728-esm-azure_1.mjs:43` AZURE_OPENAI_ENDPOINT key="AZURE_OPENAI_ENDPOINT", source_kind="environment"
+- `2177-esm-api_client.mjs:187` ASIDE_API_URL key="ASIDE_API_URL", source_kind="environment"
+- `2218-esm-claude_code_oauth.mjs:228` PI_OAUTH_CALLBACK_HOST key="PI_OAUTH_CALLBACK_HOST", source_kind="environment"
+- `2218-esm-claude_code_oauth.mjs:229` PI_OAUTH_CALLBACK_HOST key="PI_OAUTH_CALLBACK_HOST", source_kind="environment"
+- `2264-esm-models_json.mjs:127` environment source_kind="environment"
+- `2264-esm-models_json.mjs:137` environment source_kind="environment"
+
+## event (6)
+
+- `2065-cjs-oauth2client.mjs` event event_name="tokens"
+- `2183-esm-callback_server.mjs` error event_name="error"
+- `2192-esm-openai_chatgpt.mjs` error event_name="error"
+- `2218-esm-claude_code_oauth.mjs` error event_name="error"
+- `2220-esm-vercel_token_pass_oauth.mjs` error event_name="error"
+- `2273-esm-models_1.mjs` event event_name="models:inventory-changed"
+
+## listener (9)
+
+- `2183-esm-callback_server.mjs:62` once:error event_name="error", method="once"
+- `2183-esm-callback_server.mjs:64` off:error event_name="error", method="off"
+- `2183-esm-callback_server.mjs:69` on:error event_name="error", method="on"
+- `2192-esm-openai_chatgpt.mjs:64` once:error event_name="error", method="once"
+- `2192-esm-openai_chatgpt.mjs:66` removeListener:error event_name="error", method="removeListener"
+- `2192-esm-openai_chatgpt.mjs:66` on:error event_name="error", method="on"
+- `2218-esm-claude_code_oauth.mjs:148` once:error event_name="error", method="once"
+- `2218-esm-claude_code_oauth.mjs:150` off:error event_name="error", method="off"
+- `2220-esm-vercel_token_pass_oauth.mjs:98` once:error event_name="error", method="once"
+
+## request (32)
+
+- `2153-esm-radius_config.mjs:43` fetch method="fetch", operation_kind="request"
+- `2177-esm-api_client.mjs:106` fetch method="fetch", operation_kind="request"
+- `2177-esm-api_client.mjs:137` fetch method="fetch", operation_kind="request"
+- `2177-esm-api_client.mjs:19` fetch method="fetch", operation_kind="request"
+- `2177-esm-api_client.mjs:68` fetch method="fetch", operation_kind="request"
+- `2185-esm-anthropic.mjs:34` fetch method="fetch", operation_kind="request"
+- `2189-esm-github_copilot_1.mjs:59` fetch method="fetch", operation_kind="request"
+- `2189-esm-github_copilot_1.mjs:91` fetch method="fetch", operation_kind="request"
+- `2191-esm-meta.mjs:24` fetch method="fetch", operation_kind="request"
+- `2191-esm-meta.mjs:52` fetch method="fetch", operation_kind="request"
+- `2191-esm-meta.mjs:84` fetch method="fetch", operation_kind="request"
+- `2192-esm-openai_chatgpt.mjs:71` fetch method="fetch", operation_kind="request"
+- `2193-esm-openai_codex.mjs:39` fetch method="fetch", operation_kind="request"
+- `2193-esm-openai_codex.mjs:74` fetch method="fetch", operation_kind="request"
+- `2194-esm-openrouter.mjs:35` fetch method="fetch", operation_kind="request"
+- `2195-esm-radius.mjs:26` fetch method="fetch", operation_kind="request"
+- `2195-esm-radius.mjs:3` fetch method="fetch", operation_kind="request"
+- `2195-esm-radius.mjs:92` fetch method="fetch", operation_kind="request"
+- `2196-esm-xai.mjs:25` fetch method="fetch", operation_kind="request"
+- `2198-esm-model_recency.mjs:88` fetch method="fetch", operation_kind="request"
+- `2199-esm-ai_gateway_models.mjs:295` fetch method="fetch", operation_kind="request"
+- `2202-esm-usage_window.mjs:13` fetch method="fetch", operation_kind="request"
+- `2218-esm-claude_code_oauth.mjs:168` fetch method="fetch", operation_kind="request"
+- `2220-esm-vercel_token_pass_oauth.mjs:146` fetch method="fetch", operation_kind="request"
+- `2220-esm-vercel_token_pass_oauth.mjs:3` fetch method="fetch", operation_kind="request"
+- `2265-esm-openrouter_models.mjs:71` fetch method="fetch", operation_kind="request"
+- `2266-esm-claude_model_access.mjs:127` fetch method="fetch", operation_kind="request"
+- `2267-esm-commandcode.mjs:72` fetch method="fetch", operation_kind="request"
+- `2267-esm-commandcode.mjs:84` fetch method="fetch", operation_kind="request"
+- `2270-esm-model_catalog.mjs:21` fetch method="fetch", operation_kind="request"
+- `2272-esm-remote_model_catalog.mjs:74` fetch method="fetch", operation_kind="request"
+- `2273-esm-models_1.mjs:482` fetch method="fetch", operation_kind="request"
+
+## response (28)
+
+- `2153-esm-radius_config.mjs:45` text method="text", operation_kind="response-consumer"
+- `2153-esm-radius_config.mjs:46` json method="json", operation_kind="response-consumer"
+- `2177-esm-api_client.mjs:115` text method="text", operation_kind="response-consumer"
+- `2177-esm-api_client.mjs:143` text method="text", operation_kind="response-consumer"
+- `2177-esm-api_client.mjs:20` arrayBuffer method="arrayBuffer", operation_kind="response-consumer"
+- `2177-esm-api_client.mjs:74` text method="text", operation_kind="response-consumer"
+- `2185-esm-anthropic.mjs:40` text method="text", operation_kind="response-consumer"
+- `2189-esm-github_copilot_1.mjs:93` text method="text", operation_kind="response-consumer"
+- `2189-esm-github_copilot_1.mjs:96` json method="json", operation_kind="response-consumer"
+- `2192-esm-openai_chatgpt.mjs:78` text method="text", operation_kind="response-consumer"
+- `2192-esm-openai_chatgpt.mjs:81` json method="json", operation_kind="response-consumer"
+- `2194-esm-openrouter.mjs:42` json method="json", operation_kind="response-consumer"
+- `2195-esm-radius.mjs:102` json method="json", operation_kind="response-consumer"
+- `2195-esm-radius.mjs:36` json method="json", operation_kind="response-consumer"
+- `2195-esm-radius.mjs:4` text method="text", operation_kind="response-consumer"
+- `2195-esm-radius.mjs:5` json method="json", operation_kind="response-consumer"
+- `2196-esm-xai.mjs:36` json method="json", operation_kind="response-consumer"
+- `2202-esm-usage_window.mjs:18` text method="text", operation_kind="response-consumer"
+- `2202-esm-usage_window.mjs:21` json method="json", operation_kind="response-consumer"
+- `2218-esm-claude_code_oauth.mjs:174` text method="text", operation_kind="response-consumer"
+- `2220-esm-vercel_token_pass_oauth.mjs:154` json method="json", operation_kind="response-consumer"
+- `2220-esm-vercel_token_pass_oauth.mjs:9` json method="json", operation_kind="response-consumer"
+- `2265-esm-openrouter_models.mjs:73` json method="json", operation_kind="response-consumer"
+- `2266-esm-claude_model_access.mjs:129` json method="json", operation_kind="response-consumer"
+- `2267-esm-commandcode.mjs:76` json method="json", operation_kind="response-consumer"
+- `2267-esm-commandcode.mjs:90` json method="json", operation_kind="response-consumer"
+- `2270-esm-model_catalog.mjs:31` json method="json", operation_kind="response-consumer"
+- `2272-esm-remote_model_catalog.mjs:83` json method="json", operation_kind="response-consumer"
+
+## timer (12)
+
+- `1737-esm-provider_retry.mjs:53` setTimeout method="setTimeout"
+- `2136-esm-openai_codex_responses.mjs:395` setTimeout method="setTimeout"
+- `2136-esm-openai_codex_responses.mjs:445` setTimeout method="setTimeout"
+- `2136-esm-openai_codex_responses.mjs:49` setTimeout method="setTimeout"
+- `2136-esm-openai_codex_responses.mjs:616` setTimeout method="setTimeout"
+- `2183-esm-callback_server.mjs:72` setTimeout method="setTimeout"
+- `2187-esm-device_code_1.mjs:11` setTimeout method="setTimeout"
+- `2194-esm-openrouter.mjs:28` setTimeout method="setTimeout"
+- `2198-esm-model_recency.mjs:86` setTimeout method="setTimeout"
+- `2199-esm-ai_gateway_models.mjs:293` setTimeout method="setTimeout"
+- `2200-esm-claude_code_auth.mjs:9` setTimeout method="setTimeout"
+- `2275-esm-oauth_flow_manager.mjs:94` setTimeout method="setTimeout"
+
+## application-graph endpoints (66)
+
+- candidate imageGenerationModel (confidence low)
+- candidate anthropic-ratelimit-unified-overage-disabled-reason (confidence low)
+- candidate state (confidence low)
+- literal partial {'start': {'line': 74, 'column': 15}, 'end': {'line': 79, 'column': 6}} TOKEN_URL$3 (confidence exact)
+- literal partial {'start': {'line': 34, 'column': 17}, 'end': {'line': 39, 'column': 6}} dn (confidence exact)
+- candidate /v1/models/{model_id} (confidence low)
+- candidate /v1/models (confidence low)
+- literal partial {'start': {'line': 3, 'column': 17}, 'end': {'line': 3, 'column': 105}} new URL(`/v1/oauth`, dn) (confidence exact)
+- candidate customModels (confidence low)
+- candidate state (confidence low)
+- candidate state (confidence low)
+- literal partial {'start': {'line': 71, 'column': 17}, 'end': {'line': 76, 'column': 4}} TOKEN_URL$4 (confidence exact)
+- candidate retry-after (confidence low)
+- literal partial {'start': {'line': 68, 'column': 19}, 'end': {'line': 73, 'column': 10}} new URL(Xn, `${ASIDE_API_BASE_URL}/`).toString() (confidence exact)
+- candidate x-api-key (confidence low)
+- literal partial {'start': {'line': 3, 'column': 17}, 'end': {'line': 8, 'column': 6}} TOKEN_URL (confidence exact)
+- candidate OpenAI-Beta (confidence low)
+- candidate code (confidence low)
+- literal partial {'start': {'line': 168, 'column': 17}, 'end': {'line': 173, 'column': 6}} dn (confidence exact)
+- literal partial {'start': {'line': 137, 'column': 21}, 'end': {'line': 142, 'column': 10}} new URL(Xn, `${ASIDE_API_BASE_URL}/`).toString() (confidence exact)
+- literal partial {'start': {'line': 91, 'column': 17}, 'end': {'line': 91, 'column': 30}} dn (confidence exact)
+- literal partial {'start': {'line': 84, 'column': 17}, 'end': {'line': 89, 'column': 8}} `${COMMANDCODE_PROVIDER_API_BASE}/chat/completions` (confidence exact)
+- literal partial {'start': {'line': 43, 'column': 17}, 'end': {'line': 43, 'column': 78}} new URL(`/v1/config`, dn) (confidence exact)
+- candidate Authorization (confidence low)
+- literal partial {'start': {'line': 92, 'column': 15}, 'end': {'line': 97, 'column': 6}} new URL(`/v1/oauth/device`, dn) (confidence exact)
+- literal partial {'start': {'line': 146, 'column': 31}, 'end': {'line': 149, 'column': 18}} dn (confidence exact)
+- candidate commandcode (confidence low)
+- candidate modelCategories (confidence low)
+- literal partial {'start': {'line': 19, 'column': 21}, 'end': {'line': 19, 'column': 98}} dn (confidence exact)
+- literal partial {'start': {'line': 25, 'column': 15}, 'end': {'line': 30, 'column': 6}} dn (confidence exact)
+- candidate anthropic-fast-input-tokens-limit (confidence low)
+- literal partial {'start': {'line': 482, 'column': 23}, 'end': {'line': 489, 'column': 14}} `${Xn}/models` (confidence exact)
+- candidate code (confidence low)
+- candidate accept (confidence low)
+- literal partial {'start': {'line': 106, 'column': 21}, 'end': {'line': 113, 'column': 8}} new URL(Xn, `${ASIDE_API_BASE_URL}/`).toString() (confidence exact)
+- literal partial {'start': {'line': 71, 'column': 19}, 'end': {'line': 71, 'column': 88}} dn (confidence exact)
+- candidate openai-beta (confidence low)
+- candidate kimi-code (confidence low)
+- literal partial {'start': {'line': 26, 'column': 15}, 'end': {'line': 31, 'column': 6}} new URL(`/v1/oauth/token`, dn) (confidence exact)
+- literal partial {'start': {'line': 84, 'column': 17}, 'end': {'line': 94, 'column': 6}} API_KEY_MINT_URL (confidence exact)
+- candidate openai-codex (confidence low)
+- candidate anthropic-fast-output-tokens-limit (confidence low)
+- literal partial {'start': {'line': 127, 'column': 27}, 'end': {'line': 127, 'column': 84}} ei (confidence exact)
+- literal partial {'start': {'line': 13, 'column': 17}, 'end': {'line': 16, 'column': 4}} ti (confidence exact)
+- literal partial {'start': {'line': 21, 'column': 17}, 'end': {'line': 29, 'column': 4}} ei (confidence exact)
+- literal partial {'start': {'line': 74, 'column': 29}, 'end': {'line': 80, 'column': 15}} value-sha256:7a5f10877f18a14b846246a669db67d80f845c9c0191ad3f9d56b618d517480f (confidence exact)
+- candidate defaultModel (confidence low)
+- candidate /v1/models (confidence low)
+- candidate retry-after (confidence low)
+- candidate /v1/models/{model_id} (confidence low)
+- literal partial {'start': {'line': 59, 'column': 19}, 'end': {'line': 59, 'column': 96}} dn (confidence exact)
+- candidate xai-grok-oauth (confidence low)
+- literal partial {'start': {'line': 39, 'column': 17}, 'end': {'line': 39, 'column': 30}} dn (confidence exact)
+- candidate /auth/callback (confidence low)
+- literal partial {'start': {'line': 88, 'column': 17}, 'end': {'line': 88, 'column': 56}} dn (confidence exact)
+- candidate asideModelCatalog (confidence low)
+- literal partial {'start': {'line': 72, 'column': 15}, 'end': {'line': 75, 'column': 6}} `${COMMANDCODE_PROVIDER_API_BASE}/models?view=client` (confidence exact)
+- literal partial {'start': {'line': 24, 'column': 17}, 'end': {'line': 29, 'column': 6}} DEVICE_AUTHORIZATION_URL (confidence exact)
+- candidate authorization (confidence low)
+- literal partial {'start': {'line': 35, 'column': 15}, 'end': {'line': 40, 'column': 6}} TOKEN_URL$2 (confidence exact)
+- candidate github-copilot (confidence low)
+- candidate retry-after-ms (confidence low)
+- candidate code (confidence low)
+- literal partial {'start': {'line': 295, 'column': 17}, 'end': {'line': 295, 'column': 56}} dn (confidence exact)
+- candidate content-type (confidence low)
+- literal partial {'start': {'line': 52, 'column': 21}, 'end': {'line': 61, 'column': 10}} DEVICE_TOKEN_URL$1 (confidence exact)

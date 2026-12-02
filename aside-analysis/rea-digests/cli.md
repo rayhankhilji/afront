@@ -1,0 +1,294 @@
+# REA digest: cli-src
+
+Evidence `cli-src.evidence.json`; parsed 33 files, 35266 AST nodes, parse failures 0.
+
+Semantic node counts: expression 17176, call-site 2925, property-slot 1448, binding 1260, literal 860, return-site 760, parameter 722, function 700, task 260, boundary 95, promise 83, module 33, config-source 32, listener 29, event 23, request 18, timer 13, response 8
+
+## boundary (95)
+
+- `packages/common/ai/agent-stream-protocol.ts.mjs:91` parse boundary_kind="parse", field="parse", method="parse"
+- `packages/common/ai/agent-stream-protocol.ts.mjs:98` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `packages/common/ai/agent-stream-protocol.ts.mjs:98` parse boundary_kind="parse", field="parse", method="parse"
+- `packages/common/ai/oauth-refresh-error.ts.mjs:28` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/oauth-refresh-error.ts.mjs:30` Number boundary_kind="coerce", field="Number", method="Number"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1015` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1043` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1057` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1122` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1132` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1150` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:228` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:545` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:758` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/provider-error.ts.mjs:102` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `packages/common/ai/provider-error.ts.mjs:108` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/provider-error.ts.mjs:128` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `packages/common/ai/provider-error.ts.mjs:30` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `packages/common/ai/provider-error.ts.mjs:36` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/ai/provider-error.ts.mjs:45` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `packages/common/ai/provider-error.ts.mjs:75` Number boundary_kind="coerce", field="Number", method="Number"
+- `packages/common/ai/provider-error.ts.mjs:88` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `packages/common/ai/provider-error.ts.mjs:96` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `packages/common/ai/turns.ts.mjs:19` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `packages/common/session-host/client.ts.mjs:19` Number boundary_kind="coerce", field="Number", method="Number"
+- `packages/common/session-host/client.ts.mjs:19` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/session-host/client.ts.mjs:20` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/session-host/client.ts.mjs:20` Number boundary_kind="coerce", field="Number", method="Number"
+- `packages/common/session-host/client.ts.mjs:38` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/session-host/client.ts.mjs:39` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/session-host/client.ts.mjs:40` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/session-host/client.ts.mjs:46` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/utils/daemon-auth.ts.mjs:25` String boundary_kind="coerce", field="String", method="String"
+- `packages/common/utils/daemon-auth.ts.mjs:41` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `packages/common/utils/websocket-url.ts.mjs:10` String boundary_kind="coerce", field="String", method="String"
+- `packages/native-helper-binding/src/index.ts.mjs:106` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `packages/native-helper-binding/src/index.ts.mjs:108` String boundary_kind="coerce", field="String", method="String"
+- `packages/native-helper-binding/src/index.ts.mjs:147` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `packages/native-helper-binding/src/index.ts.mjs:149` String boundary_kind="coerce", field="String", method="String"
+- `packages/native-helper-binding/src/index.ts.mjs:70` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `packages/native-helper-binding/src/index.ts.mjs:84` String boundary_kind="coerce", field="String", method="String"
+- `src/auth.ts.mjs:114` String boundary_kind="coerce", field="String", method="String"
+- `src/auth.ts.mjs:14` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `src/auth.ts.mjs:14` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `src/auth.ts.mjs:159` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `src/auth.ts.mjs:196` parse boundary_kind="parse", field="parse", method="parse"
+- `src/auth.ts.mjs:196` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/auth.ts.mjs:201` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `src/auth.ts.mjs:35` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/auth.ts.mjs:61` parse boundary_kind="parse", field="parse", method="parse"
+- `src/index.ts.mjs:127` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:1311` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:1360` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:145` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:1454` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:1510` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:1895` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:1907` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:191` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:2023` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:2057` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:2101` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:2154` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:2175` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:219` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/index.ts.mjs:2220` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:322` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:441` parse boundary_kind="parse", field="parse", method="parse"
+- `src/index.ts.mjs:55` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/index.ts.mjs:56` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/index.ts.mjs:576` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/index.ts.mjs:596` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:760` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `src/index.ts.mjs:795` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/index.ts.mjs:843` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:85` parse boundary_kind="parse", field="parse", method="parse"
+- `src/index.ts.mjs:87` parse boundary_kind="parse", field="parse", method="parse"
+- `src/index.ts.mjs:929` String boundary_kind="coerce", field="String", method="String"
+- `src/index.ts.mjs:97` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `src/index.ts.mjs:97` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `src/launch-aside.ts.mjs:148` String boundary_kind="coerce", field="String", method="String"
+- `src/launch-aside.ts.mjs:151` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/launch-aside.ts.mjs:169` String boundary_kind="coerce", field="String", method="String"
+- `src/launch-aside.ts.mjs:173` String boundary_kind="coerce", field="String", method="String"
+- `src/launch-aside.ts.mjs:179` String boundary_kind="coerce", field="String", method="String"
+- `src/launch-aside.ts.mjs:204` String boundary_kind="coerce", field="String", method="String"
+- `src/lib/terminal.ts.mjs:27` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/lib/terminal.ts.mjs:9` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/program.ts.mjs:160` Boolean boundary_kind="coerce", field="Boolean", method="Boolean"
+- `src/program.ts.mjs:28` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/program.ts.mjs:77` Number boundary_kind="coerce", field="Number", method="Number"
+- `src/session-host.ts.mjs:15` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `src/session-host.ts.mjs:15` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+
+## config-source (32)
+
+- `packages/common/developers/skill-targets.ts.mjs:4` XDG_CONFIG_HOME key="XDG_CONFIG_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:5` CODEX_HOME key="CODEX_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:52` T3CODE_HOME key="T3CODE_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:59` HERDR_APP_HOME key="HERDR_APP_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:6` CLAUDE_CONFIG_DIR key="CLAUDE_CONFIG_DIR", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:60` XDG_CONFIG_HOME key="XDG_CONFIG_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:60` HERDR_CONFIG_PATH key="HERDR_CONFIG_PATH", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:66` ORCA_USER_DATA key="ORCA_USER_DATA", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:7` OPENCLAW_STATE_DIR key="OPENCLAW_STATE_DIR", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:70` XDG_DATA_HOME key="XDG_DATA_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:8` LOCALAPPDATA key="LOCALAPPDATA", source_kind="default"
+- `packages/common/developers/skill-targets.ts.mjs:8` HERMES_HOME key="HERMES_HOME", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:8` LOCALAPPDATA key="LOCALAPPDATA", source_kind="environment"
+- `packages/common/developers/skill-targets.ts.mjs:9` APPDATA key="APPDATA", source_kind="default"
+- `packages/common/developers/skill-targets.ts.mjs:9` APPDATA key="APPDATA", source_kind="environment"
+- `packages/native-helper-binding/src/index.ts.mjs:29` LOCALAPPDATA key="LOCALAPPDATA", source_kind="environment"
+- `packages/native-helper-binding/src/index.ts.mjs:29` LOCALAPPDATA key="LOCALAPPDATA", source_kind="default"
+- `packages/native-helper-binding/src/index.ts.mjs:32` ASIDE_CLI_INSTALL_DIR key="ASIDE_CLI_INSTALL_DIR", source_kind="default"
+- `packages/native-helper-binding/src/index.ts.mjs:32` ASIDE_CLI_INSTALL_DIR key="ASIDE_CLI_INSTALL_DIR", source_kind="environment"
+- `packages/native-helper-binding/src/index.ts.mjs:6` ASIDE_PRODUCT_VARIANT key="ASIDE_PRODUCT_VARIANT", source_kind="default"
+- `packages/native-helper-binding/src/index.ts.mjs:6` ASIDE_PRODUCT_VARIANT key="ASIDE_PRODUCT_VARIANT", source_kind="environment"
+- `packages/native-helper-binding/src/index.ts.mjs:65` ASIDE_NATIVE_HELPER_BINDING key="ASIDE_NATIVE_HELPER_BINDING", source_kind="environment"
+- `src/lib/paths.ts.mjs:3` ASIDE_CLI_INSTALL_DIR key="ASIDE_CLI_INSTALL_DIR", source_kind="environment"
+- `src/lib/paths.ts.mjs:3` ASIDE_CLI_INSTALL_DIR key="ASIDE_CLI_INSTALL_DIR", source_kind="default"
+- `src/lib/terminal.ts.mjs:11` NO_COLOR key="NO_COLOR", source_kind="environment"
+- `src/lib/terminal.ts.mjs:24` ASIDE_DEBUG key="ASIDE_DEBUG", source_kind="environment"
+- `src/lib/terminal.ts.mjs:27` CI key="CI", source_kind="environment"
+- `src/lib/terminal.ts.mjs:8` FORCE_COLOR key="FORCE_COLOR", source_kind="environment"
+- `src/lib/terminal.ts.mjs:9` TERM key="TERM", source_kind="environment"
+- `src/session-host.ts.mjs:3` ASIDE_API_URL key="ASIDE_API_URL", source_kind="environment"
+- `src/session-host.ts.mjs:3` ASIDE_API_URL key="ASIDE_API_URL", source_kind="default", value="https://api.aside.com"
+
+## event (23)
+
+- `packages/native-helper-binding/src/index.ts.mjs` exit event_name="exit"
+- `packages/native-helper-binding/src/index.ts.mjs` error event_name="error"
+- `packages/native-helper-binding/src/index.ts.mjs` event event_name="message"
+- `src/auth.ts.mjs` event event_name="SIGTERM"
+- `src/auth.ts.mjs` event event_name="SIGINT"
+- `src/index.ts.mjs` end event_name="end"
+- `src/index.ts.mjs` error event_name="error"
+- `src/index.ts.mjs` close event_name="close"
+- `src/index.ts.mjs` event event_name="SIGINT"
+- `src/index.ts.mjs` event event_name="SIGTERM"
+- `src/index.ts.mjs` event event_name="SIGHUP"
+- `src/launch-aside.ts.mjs` error event_name="error"
+- `src/launch-aside.ts.mjs` data event_name="data"
+- `src/launch-aside.ts.mjs` spawn event_name="spawn"
+- `src/launch-aside.ts.mjs` close event_name="close"
+
+## listener (29)
+
+- `packages/native-helper-binding/src/index.ts.mjs:141` once:message event_name="message", method="once"
+- `packages/native-helper-binding/src/index.ts.mjs:152` once:error event_name="error", method="once"
+- `packages/native-helper-binding/src/index.ts.mjs:153` once:exit event_name="exit", method="once"
+- `src/auth.ts.mjs:139` once:SIGINT event_name="SIGINT", method="once"
+- `src/auth.ts.mjs:140` once:SIGTERM event_name="SIGTERM", method="once"
+- `src/auth.ts.mjs:226` removeListener:SIGINT event_name="SIGINT", method="removeListener"
+- `src/auth.ts.mjs:227` removeListener:SIGTERM event_name="SIGTERM", method="removeListener"
+- `src/index.ts.mjs:1331` once:SIGINT event_name="SIGINT", method="once"
+- `src/index.ts.mjs:1332` once:SIGTERM event_name="SIGTERM", method="once"
+- `src/index.ts.mjs:1423` removeListener:SIGINT event_name="SIGINT", method="removeListener"
+- `src/index.ts.mjs:1424` removeListener:SIGTERM event_name="SIGTERM", method="removeListener"
+- `src/index.ts.mjs:1901` once:end event_name="end", method="once"
+- `src/index.ts.mjs:1902` once:close event_name="close", method="once"
+- `src/index.ts.mjs:1903` once:SIGINT event_name="SIGINT", method="once"
+- `src/index.ts.mjs:1904` once:SIGTERM event_name="SIGTERM", method="once"
+- `src/index.ts.mjs:1905` once:SIGHUP event_name="SIGHUP", method="once"
+- `src/index.ts.mjs:481` on:error event_name="error", method="on"
+- `src/index.ts.mjs:482` on:close event_name="close", method="on"
+- `src/index.ts.mjs:511` on:error event_name="error", method="on"
+- `src/index.ts.mjs:512` on:close event_name="close", method="on"
+- `src/launch-aside.ts.mjs:100` once:error event_name="error", method="once"
+- `src/launch-aside.ts.mjs:101` once:close event_name="close", method="once"
+- `src/launch-aside.ts.mjs:115` once:error event_name="error", method="once"
+- `src/launch-aside.ts.mjs:116` once:spawn event_name="spawn", method="once"
+- `src/launch-aside.ts.mjs:131` on:data event_name="data", method="on"
+- `src/launch-aside.ts.mjs:132` once:error event_name="error", method="once"
+- `src/launch-aside.ts.mjs:133` once:close event_name="close", method="once"
+- `src/launch-aside.ts.mjs:139` once:error event_name="error", method="once"
+- `src/launch-aside.ts.mjs:99` on:data event_name="data", method="on"
+
+## request (18)
+
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:184` WebSocket method="WebSocket", operation_kind="request"
+- `packages/common/utils/daemon-auth.ts.mjs:125` fetch method="fetch", operation_kind="request"
+- `packages/common/utils/daemon-auth.ts.mjs:217` fetch method="fetch", operation_kind="request"
+- `packages/common/utils/daemon-auth.ts.mjs:238` WebSocket method="WebSocket", operation_kind="request"
+- `packages/common/utils/daemon-auth.ts.mjs:94` fetch method="fetch", operation_kind="request"
+- `src/auth.ts.mjs:147` fetch method="fetch", operation_kind="request"
+- `src/auth.ts.mjs:179` fetch method="fetch", operation_kind="request"
+- `src/auth.ts.mjs:229` fetch method="fetch", operation_kind="request"
+- `src/auth.ts.mjs:244` fetch method="fetch", operation_kind="request"
+- `src/auth.ts.mjs:47` fetch method="fetch", operation_kind="request"
+- `src/index.ts.mjs:1275` WebSocket method="WebSocket", operation_kind="request"
+- `src/index.ts.mjs:171` fetch method="fetch", operation_kind="request"
+- `src/index.ts.mjs:176` WebSocket method="WebSocket", operation_kind="request"
+- `src/index.ts.mjs:442` fetch method="fetch", operation_kind="request"
+- `src/index.ts.mjs:497` fetch method="fetch", operation_kind="request"
+- `src/index.ts.mjs:83` fetch method="fetch", operation_kind="request"
+- `src/launch-aside.ts.mjs:183` fetch method="fetch", operation_kind="request"
+- `src/session-host.ts.mjs:87` fetch method="fetch", operation_kind="request"
+
+## response (8)
+
+- `packages/common/utils/daemon-auth.ts.mjs:107` json method="json", operation_kind="response-consumer"
+- `packages/common/utils/daemon-auth.ts.mjs:143` json method="json", operation_kind="response-consumer"
+- `src/auth.ts.mjs:159` json method="json", operation_kind="response-consumer"
+- `src/auth.ts.mjs:186` json method="json", operation_kind="response-consumer"
+- `src/auth.ts.mjs:55` json method="json", operation_kind="response-consumer"
+- `src/index.ts.mjs:444` arrayBuffer method="arrayBuffer", operation_kind="response-consumer"
+- `src/index.ts.mjs:499` text method="text", operation_kind="response-consumer"
+- `src/index.ts.mjs:85` json method="json", operation_kind="response-consumer"
+
+## timer (13)
+
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1085` setTimeout method="setTimeout"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1113` setTimeout method="setTimeout"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:1134` setTimeout method="setTimeout"
+- `packages/common/ai/pi-agent-realtime-client.ts.mjs:616` setTimeout method="setTimeout"
+- `src/auth.ts.mjs:143` setTimeout delay_milliseconds=600000, method="setTimeout"
+- `src/auth.ts.mjs:166` setTimeout method="setTimeout"
+- `src/index.ts.mjs:1152` setTimeout method="setTimeout"
+- `src/index.ts.mjs:1747` setTimeout method="setTimeout"
+- `src/index.ts.mjs:1865` setTimeout delay_milliseconds=2000, method="setTimeout"
+- `src/index.ts.mjs:1886` setInterval method="setInterval"
+- `src/index.ts.mjs:1972` setTimeout method="setTimeout"
+- `src/index.ts.mjs:2168` setTimeout delay_milliseconds=1500, method="setTimeout"
+- `src/index.ts.mjs:2170` setTimeout method="setTimeout"
+
+## application-graph endpoints (58)
+
+- literal cli.skillsShow (confidence exact)
+- literal sessions.list (confidence exact)
+- literal sessions.get (confidence exact)
+- literal client.cli.replClose (confidence exact)
+- literal cli.browserProfiles (confidence exact)
+- literal partial {'start': {'line': 229, 'column': 9}, 'end': {'line': 235, 'column': 5}} `${ASIDE_API_BASE_URL}/auth/device-code/cancel` (confidence exact)
+- literal cli.replStart (confidence exact)
+- literal partial {'start': {'line': 171, 'column': 10}, 'end': {'line': 174, 'column': 5}} request (confidence exact)
+- literal partial {'start': {'line': 442, 'column': 32}, 'end': {'line': 442, 'column': 64}} windowsRelease.installUrl (confidence exact)
+- literal partial {'start': {'line': 87, 'column': 9}, 'end': {'line': 93, 'column': 4}} url (confidence exact)
+- literal sessions.messages (confidence exact)
+- literal models.listAvailable (confidence exact)
+- literal cli.skillsList (confidence exact)
+- literal partial {'start': {'line': 1275, 'column': 42}, 'end': {'line': 1275, 'column': 118}} withSessionHostToken(toWebSocketUrl$1(url), await getToken()) (confidence exact)
+- literal settings.set (confidence exact)
+- literal cli.replRun (confidence exact)
+- literal client.cli.replRun (confidence exact)
+- literal sessions.queue (confidence exact)
+- literal partial {'start': {'line': 176, 'column': 43}, 'end': {'line': 176, 'column': 110}} toWebSocketUrl$1(url) (confidence exact)
+- literal sessions.abort (confidence exact)
+- literal partial {'start': {'line': 125, 'column': 25}, 'end': {'line': 134, 'column': 5}} new URL("/auth/daemon/session", baseUrl) (confidence exact)
+- literal client.cli.computerRun (confidence exact)
+- literal cli.resolveBrowserBinding (confidence exact)
+- literal partial {'start': {'line': 244, 'column': 7}, 'end': {'line': 254, 'column': 3}} `${ASIDE_API_BASE_URL}/auth/signout` (confidence exact)
+- candidate afterSeq (confidence low)
+- literal memory.search (confidence exact)
+- literal partial {'start': {'line': 179, 'column': 21}, 'end': {'line': 185, 'column': 6}} `${ASIDE_API_BASE_URL}/auth/device-code/poll` (confidence exact)
+- literal settings.get (confidence exact)
+- literal cli.replDescription (confidence exact)
+- literal partial {'start': {'line': 217, 'column': 26}, 'end': {'line': 217, 'column': 95}} request (confidence exact)
+- literal partial {'start': {'line': 238, 'column': 9}, 'end': {'line': 238, 'column': 81}} toWebSocketUrl$1(url) (confidence exact)
+- literal partial {'start': {'line': 83, 'column': 31}, 'end': {'line': 83, 'column': 92}} getLatestReleaseUrl() (confidence exact)
+- literal cli.replState (confidence exact)
+- literal partial {'start': {'line': 183, 'column': 8}, 'end': {'line': 183, 'column': 86}} new URL("/health", daemonBaseUrl) (confidence exact)
+- literal cli.computerStart (confidence exact)
+- literal partial {'start': {'line': 497, 'column': 31}, 'end': {'line': 497, 'column': 48}} installUrl (confidence exact)
+- literal trpcClient.accounts.apiAccessToken (confidence exact)
+- literal accounts.summary (confidence exact)
+- literal sessions.steer (confidence exact)
+- candidate runId (confidence low)
+- literal partial {'start': {'line': 184, 'column': 57}, 'end': {'line': 184, 'column': 75}} url (confidence exact)
+- literal sessions.interrupt (confidence exact)
+- literal cli.replClose (confidence exact)
+- literal partial {'start': {'line': 147, 'column': 30}, 'end': {'line': 157, 'column': 4}} `${ASIDE_API_BASE_URL}/auth/device-code/start` (confidence exact)
+- literal memory.readFile (confidence exact)
+- literal partial {'start': {'line': 47, 'column': 24}, 'end': {'line': 54, 'column': 3}} `${ASIDE_API_BASE_URL}${pathname}` (confidence exact)
+- literal sessions.archive (confidence exact)
+- literal sessions.delete (confidence exact)
+- literal sessions.create (confidence exact)
+- literal accounts.auth.me (confidence exact)
+- literal developers.refreshAsideBrowserSkills (confidence exact)
+- literal memory.getDirectory (confidence exact)
+- literal memory.listFiles (confidence exact)
+- literal partial {'start': {'line': 94, 'column': 29}, 'end': {'line': 97, 'column': 5}} challengeUrl (confidence exact)
+- candidate client (confidence low)
+- literal trpcClient.cli.replDescription (confidence exact)
+- literal accounts.get (confidence exact)
+- literal client.cli.computerClose (confidence exact)

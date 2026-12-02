@@ -1,0 +1,294 @@
+# REA digest: chat-session
+
+Evidence `chat-session.evidence.json`; parsed 83 files, 291328 AST nodes, parse failures 0.
+
+Semantic node counts: expression 67578, call-site 10233, binding 6102, property-slot 4944, literal 3482, parameter 2672, function 2422, return-site 2164, task 190, promise 64, boundary 53, module 48, event 22, listener 13, timer 7, request 5, response 1
+
+## boundary (53)
+
+- `_projectId-onp8G-xK.js:1` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `_sessionId-BIWmJa86.js:12` Number boundary_kind="coerce", field="Number", method="Number"
+- `connect-dialog-Be7-P5nO.js:1` parse boundary_kind="parse", field="parse", method="parse"
+- `connect-dialog-Be7-P5nO.js:1` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `connect-dialog-Be7-P5nO.js:5` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `connect-dialog-Be7-P5nO.js:5` String boundary_kind="coerce", field="String", method="String"
+- `conversation-BqA0Xc0h.js:1` String boundary_kind="coerce", field="String", method="String"
+- `conversation-BqA0Xc0h.js:1` parse boundary_kind="parse", field="parse", method="parse"
+- `conversation-BqA0Xc0h.js:2` String boundary_kind="coerce", field="String", method="String"
+- `conversation-BqA0Xc0h.js:2` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `conversation-BqA0Xc0h.js:2` parse boundary_kind="parse", field="parse", method="parse"
+- `create-editor-CNKOtmqu.js:6` Number boundary_kind="coerce", field="Number", method="Number"
+- `draft-artifacts-registry-B5KyWThl.js:1` parseInt boundary_kind="coerce", field="parseInt", method="parseInt"
+- `draft-artifacts-registry-B5KyWThl.js:1` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `draft-artifacts-registry-B5KyWThl.js:5` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `draft-storage-DcBELZO5.js:1` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `draft-storage-DcBELZO5.js:1` parse boundary_kind="parse", field="parse", method="parse"
+- `error-test-DnQeEYui.js:1` String boundary_kind="coerce", field="String", method="String"
+- `file-attachments-wKVZ4XEJ.js:1` String boundary_kind="coerce", field="String", method="String"
+- `island-DVr0Qjkz.js:2` String boundary_kind="coerce", field="String", method="String"
+- `mcps-CbW5Bjxb.js:1` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `mcps-CbW5Bjxb.js:1` parse boundary_kind="parse", field="parse", method="parse"
+- `mcps-CbW5Bjxb.js:2` String boundary_kind="coerce", field="String", method="String"
+- `mcps-CbW5Bjxb.js:4` String boundary_kind="coerce", field="String", method="String"
+- `model-BJftIbUN.js:1` Number boundary_kind="coerce", field="Number", method="Number"
+- `model-select-D9vz8Bi-.js:1` String boundary_kind="coerce", field="String", method="String"
+- `permission-approval-C6uV6TtD.js:8` parse boundary_kind="parse", field="parse", method="parse"
+- `permission-approval-C6uV6TtD.js:8` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `permission-approval-C6uV6TtD.js:8` Number boundary_kind="coerce", field="Number", method="Number"
+
+## event (22)
+
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="pointerDown"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="pointerUp"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="slideFocusStart"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="reInit"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="select"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="destroy"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="scroll"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="slidesInView"
+- `draft-artifacts-registry-B5KyWThl.js` init event_name="init"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="resize"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="slidesChanged"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="slideFocus"
+- `draft-artifacts-registry-B5KyWThl.js` event event_name="settle"
+- `draft-artifacts-registry-B5KyWThl.js:1` None
+- `mcps-CbW5Bjxb.js:2` None
+- `permission-approval-C6uV6TtD.js` event event_name="reInit"
+- `permission-approval-C6uV6TtD.js:1` None
+
+## listener (13)
+
+- `draft-artifacts-registry-B5KyWThl.js:1` addListener method="addListener"
+- `draft-artifacts-registry-B5KyWThl.js:1` off:reInit event_name="reInit", method="off"
+- `draft-artifacts-registry-B5KyWThl.js:1` off:select event_name="select", method="off"
+- `draft-artifacts-registry-B5KyWThl.js:1` on:reInit event_name="reInit", method="on"
+- `draft-artifacts-registry-B5KyWThl.js:1` on:select event_name="select", method="on"
+- `draft-artifacts-registry-B5KyWThl.js:1` removeListener method="removeListener"
+- `mcps-CbW5Bjxb.js:2` addListener method="addListener"
+- `mcps-CbW5Bjxb.js:2` removeListener method="removeListener"
+- `permission-approval-C6uV6TtD.js:1` addListener method="addListener"
+- `permission-approval-C6uV6TtD.js:1` removeListener method="removeListener"
+- `permission-approval-C6uV6TtD.js:8` off:reInit event_name="reInit", method="off"
+- `permission-approval-C6uV6TtD.js:8` on:reInit event_name="reInit", method="on"
+
+## request (5)
+
+- `conversation-BqA0Xc0h.js:1` fetch method="fetch", operation_kind="request"
+- `conversation-BqA0Xc0h.js:2` fetch method="fetch", operation_kind="request"
+
+## response (1)
+
+- `conversation-BqA0Xc0h.js:2` json method="json", operation_kind="response-consumer"
+
+## timer (7)
+
+- `_sessionId-BIWmJa86.js:1` setTimeout method="setTimeout"
+- `connect-dialog-Be7-P5nO.js:5` setTimeout method="setTimeout"
+- `conversation-BqA0Xc0h.js:2` setTimeout delay_milliseconds=250, method="setTimeout"
+- `draft-artifacts-registry-B5KyWThl.js:1` setTimeout delay_milliseconds=0, method="setTimeout"
+- `permission-approval-C6uV6TtD.js:8` setTimeout method="setTimeout"
+
+## application-graph endpoints (202)
+
+- literal developers.checkAgentInstallations (confidence exact)
+- literal sessions.createAndPrompt (confidence exact)
+- literal  (confidence exact)
+- literal models.removeCustomProviderConfig (confidence exact)
+- literal mcp.testConnection (confidence exact)
+- literal sessions.clearMessages (confidence exact)
+- candidate /u/$userId/settings/billing (confidence low)
+- candidate /u/$userId/settings/statistics (confidence low)
+- literal models.setAiGatewayModelIds (confidence exact)
+- literal referrals.getCode (confidence exact)
+- literal memory.getHistoryEntry (confidence exact)
+- literal models.getCustomProviderConfig (confidence exact)
+- literal partial {'start': {'line': 1, 'column': 4330}, 'end': {'line': 1, 'column': 4406}} e (confidence exact)
+- literal memory.runDreaming (confidence exact)
+- literal models.oauthAuthorize (confidence exact)
+- candidate /u/$userId/settings/developers (confidence low)
+- literal agentRuntime.install (confidence exact)
+- literal projects.setSkillEnabled (confidence exact)
+- literal projects.list (confidence exact)
+- literal projects.defaultWorkspacePath (confidence exact)
+- candidate /u/$userId/settings/account (confidence low)
+- candidate /u/$userId/settings/password (confidence low)
+- literal settings.getAll (confidence exact)
+- literal memory.readFile (confidence exact)
+- literal agentRuntime.job (confidence exact)
+- literal memory.redactHistory (confidence exact)
+- literal memory.listFiles (confidence exact)
+- literal analytics.isExperimentalEligible (confidence exact)
+- literal models.discoverCustomProviderModels (confidence exact)
+- literal sessions.branch (confidence exact)
+- literal sessions.files.list (confidence exact)
+- literal partial {'start': {'line': 1, 'column': 20697}, 'end': {'line': 1, 'column': 20826}} `${q}/channel-chat/tasks/${encodeURIComponent(s)}/read` (confidence exact)
+- literal memory.listHistory (confidence exact)
+- literal meta.open (confidence exact)
+- literal projects.get (confidence exact)
+- literal projects.archive (confidence exact)
+- literal memory.getDirectory (confidence exact)
+- candidate /u/$userId/settings/archived-chats (confidence low)
+- candidate /u/$userId/settings/channels (confidence low)
+- literal settings.getAll (confidence exact)
+- literal computerUse.status (confidence exact)
+- literal projects.list (confidence exact)
+- literal projects.importFiles (confidence exact)
+- literal mcp.saveServer (confidence exact)
+- literal projects.update (confidence exact)
+- literal projects.get (confidence exact)
+- candidate /u/$userId/settings/routines (confidence low)
+- literal sessions.turns.list (confidence exact)
+- literal sessions.share (confidence exact)
+- literal memory.rerunExtraction (confidence exact)
+- candidate /u/$userId/settings/memories/context-awareness (confidence low)
+- candidate /u/$userId/settings/plugins/mcps (confidence low)
+- literal models.removeCustomProviderConfig (confidence exact)
+- literal settings.setCompletionSound (confidence exact)
+- literal projects.readFile (confidence exact)
+- candidate /u/$userId/settings/general?open_send_feedback=1 (confidence low)
+- literal models.listAvailableImages (confidence exact)
+- literal meta.resolvePath (confidence exact)
+- literal meta.open (confidence exact)
+- literal projects.readSkillFile (confidence exact)
+- literal models.setCredential (confidence exact)
+- candidate /u/$userId/settings/plugins/skills (confidence low)
+- literal settings.getAll (confidence exact)
+- literal partial {'start': {'line': 1, 'column': 4183}, 'end': {'line': 1, 'column': 4216}} B(q(r),await v(s)) (confidence exact)
+- literal meta.copyFile (confidence exact)
+- literal billing.getSubscription (confidence exact)
+- candidate /u/$userId/settings/memories (confidence low)
+- literal inbox.revokeNotificationGrant (confidence exact)
+- literal sessions.files.uploadAttachment (confidence exact)
+- candidate /u/$userId/settings/privacy (confidence low)
+- literal accounts.get (confidence exact)
+- literal models.oauthCancel (confidence exact)
+- literal settings.getAll (confidence exact)
+- literal billing.getSubscription (confidence exact)
+- literal mcp.connectionStatus (confidence exact)
+- literal projects.listSkillsForSettings (confidence exact)
+- literal models.listCredentials (confidence exact)
+- literal mcp.setEnabled (confidence exact)
+- literal billing.getSubscription (confidence exact)
+- literal sessions.archive (confidence exact)
+- literal accounts.auth.devices (confidence exact)
+- literal billing.createAddOnCheckout (confidence exact)
+- literal mcp.cancel (confidence exact)
+- literal developers.installCli (confidence exact)
+- literal meta.open (confidence exact)
+- candidate /u/$userId/settings/general (confidence low)
+- literal accounts.get (confidence exact)
+- literal partial {'start': {'line': 1, 'column': 12545}, 'end': {'line': 1, 'column': 12655}} l (confidence exact)
+- literal sessions.tabs.remove (confidence exact)
+- literal sessions.tabs.list (confidence exact)
+- literal sessions.files.metadata (confidence exact)
+- literal sessions.listPreviewItems (confidence exact)
+- literal sessions.listPreviewItems (confidence exact)
+- candidate /channels (confidence low)
+- literal settings.getAll (confidence exact)
+- literal sessions.listRuns (confidence exact)
+- literal projects.create (confidence exact)
+- literal models.oauthStatus (confidence exact)
+- literal sessions.listPreviewItems (confidence exact)
+- literal routines.summary (confidence exact)
+- literal settings.getAll (confidence exact)
+- literal projects.listSkillsForSettings (confidence exact)
+- literal sessions.delete (confidence exact)
+- literal sessions.moveQueuedMessage (confidence exact)
+- literal sessions.updateQueuedMessage (confidence exact)
+- candidate /u/$userId/settings/lasso (confidence low)
+- literal projects.archive (confidence exact)
+- literal sessions.compact (confidence exact)
+- literal memory.listFiles (confidence exact)
+- literal memory.writeFile (confidence exact)
+- literal sessions.liveToolCalls (confidence exact)
+- literal developers.launchCodingAgent (confidence exact)
+- literal models.removeCredential (confidence exact)
+- literal sessions.resolveSuspension (confidence exact)
+- literal computerUse.setup (confidence exact)
+- literal meta.openWith (confidence exact)
+- literal developers.checkCliInstallation (confidence exact)
+- candidate /u/$userId/settings/projects (confidence low)
+- literal sessions.update (confidence exact)
+- literal sessions.editUserMessage (confidence exact)
+- literal agentRuntime.status (confidence exact)
+- candidate custom-json (confidence low)
+- literal settings.getCompletionSound (confidence exact)
+- literal projects.deleteSkill (confidence exact)
+- literal mcp.connect (confidence exact)
+- literal meta.open (confidence exact)
+- candidate /u/$userId/settings/agents (confidence low)
+- literal partial {'start': {'line': 1, 'column': 9664}, 'end': {'line': 1, 'column': 9712}} D (confidence exact)
+- literal sessions.files.delete (confidence exact)
+- literal sessions.messageRows (confidence exact)
+- literal sessions.resolveSuspension (confidence exact)
+- literal memory.listHistory (confidence exact)
+- candidate open_send_feedback (confidence low)
+- literal accounts.get (confidence exact)
+- literal models.oauthCallback (confidence exact)
+- literal models.setAsideModelIds (confidence exact)
+- literal projects.create (confidence exact)
+- literal sessions.removeQueuedMessage (confidence exact)
+- candidate /u/$userId/inbox (confidence low)
+- literal projects.list (confidence exact)
+- literal developers.installCodingAgentTools (confidence exact)
+- literal projects.setSkillAgents (confidence exact)
+- literal accounts.get (confidence exact)
+- literal passwordManager.accounts.list (confidence exact)
+- literal inbox.overview (confidence exact)
+- literal models.listOpenRouterModelIds (confidence exact)
+- literal models.searchAiGatewayModels (confidence exact)
+- literal projects.delete (confidence exact)
+- literal sessions.tabs.list (confidence exact)
+- literal models.listSettingsInventory (confidence exact)
+- literal meta.open (confidence exact)
+- literal partial {'start': {'line': 2, 'column': 15570}, 'end': {'line': 2, 'column': 15632}} a (confidence exact)
+- literal projects.createSkill (confidence exact)
+- literal routines.list (confidence exact)
+- literal models.listAsideModelIds (confidence exact)
+- candidate event-bus?pattern=account%3Aupdated (confidence low)
+- literal partial {'start': {'line': 1, 'column': 16717}, 'end': {'line': 1, 'column': 16791}} m (confidence exact)
+- literal settings.resetCompletionSound (confidence exact)
+- literal accounts.get (confidence exact)
+- candidate /u/$userId/settings/appearance (confidence low)
+- literal models.listAiGatewayModelIds (confidence exact)
+- literal models.searchAsideModels (confidence exact)
+- literal projects.getSkillsDirectory (confidence exact)
+- literal memory.listFiles (confidence exact)
+- literal projects.updateSkill (confidence exact)
+- literal settings.getAll (confidence exact)
+- literal projects.update (confidence exact)
+- literal projects.copySkillForCustomization (confidence exact)
+- literal sessions.resolveSuspension (confidence exact)
+- candidate chat-annotation (confidence low)
+- literal sessions.files.rename (confidence exact)
+- literal computerUse.stop (confidence exact)
+- literal projects.list (confidence exact)
+- literal memory.revertHistoryEntry (confidence exact)
+- literal projects.importSkillFolder (confidence exact)
+- literal models.searchOpenRouterModels (confidence exact)
+- literal sessions.listPreviewItems (confidence exact)
+- literal projects.deleteSkill (confidence exact)
+- literal models.setCustomProvidersConfig (confidence exact)
+- literal meta.listOpenApps (confidence exact)
+- literal partial {'start': {'line': 2, 'column': 6677}, 'end': {'line': 2, 'column': 6812}} `${q}/cloud-agent/sessions/${encodeURIComponent(s)}/vault-key` (confidence exact)
+- literal sessions.interrupt (confidence exact)
+- literal sessions.get (confidence exact)
+- literal sessions.unshare (confidence exact)
+- literal projects.writeFile (confidence exact)
+- literal mcp.deleteServer (confidence exact)
+- literal meta.open (confidence exact)
+- literal sessions.turns.messages (confidence exact)
+- literal partial {'start': {'line': 2, 'column': 15799}, 'end': {'line': 2, 'column': 15930}} `${q}/assets/link-preview/image?${new URLSearchParams({url:m.image})}` (confidence exact)
+- literal projects.list (confidence exact)
+- literal computerUse.dismiss (confidence exact)
+- literal sessions.interrupt (confidence exact)
+- literal sessions.create (confidence exact)
+- literal accounts.auth.syncRecoveryNudge (confidence exact)
+- literal projects.listFiles (confidence exact)
+- literal routines.list (confidence exact)
+- candidate /u/$userId/settings/mini-popup (confidence low)
+- candidate /u/$userId/settings/model (confidence low)
+- literal models.setOpenRouterModelIds (confidence exact)
+- literal computerUse.continue (confidence exact)
+- literal sessions.shareStatus (confidence exact)
+- literal mcp.refreshTools (confidence exact)

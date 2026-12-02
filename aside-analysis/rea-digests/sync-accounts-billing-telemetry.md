@@ -1,0 +1,327 @@
+# REA digest: sync-accounts-billing-telemetry
+
+Evidence `sync-accounts-billing-telemetry.evidence.json`; parsed 64 files, 76318 AST nodes, parse failures 0.
+
+Semantic node counts: expression 43300, call-site 6112, property-slot 2968, binding 2683, parameter 1817, literal 1723, function 1513, return-site 1354, task 403, boundary 171, promise 139, module 64, event 35, timer 19, listener 13, request 11, response 7, config-source 1
+
+## boundary (171)
+
+- `0392-esm-client_7.mjs:105` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:1123` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `0392-esm-client_7.mjs:1197` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:1441` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:1442` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:1443` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:1454` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:1468` String boundary_kind="coerce", field="String", method="String"
+- `0392-esm-client_7.mjs:503` parseInt boundary_kind="coerce", field="parseInt", method="parseInt"
+- `0392-esm-client_7.mjs:904` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `0392-esm-client_7.mjs:999` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1126-esm-posthog.mjs:18` Number boundary_kind="coerce", field="Number", method="Number"
+- `1136-esm-registry_2.mjs:120` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:124` Number boundary_kind="coerce", field="Number", method="Number"
+- `1136-esm-registry_2.mjs:125` Number boundary_kind="coerce", field="Number", method="Number"
+- `1136-esm-registry_2.mjs:153` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1136-esm-registry_2.mjs:173` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1136-esm-registry_2.mjs:173` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1136-esm-registry_2.mjs:296` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1136-esm-registry_2.mjs:3` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1136-esm-registry_2.mjs:326` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:330` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:338` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:383` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:400` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:406` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:411` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:432` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:449` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:474` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:491` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:492` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:600` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:633` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:643` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:645` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:651` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:660` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:667` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:672` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:675` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:678` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:683` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:69` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:704` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:705` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:717` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:741` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:745` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:751` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:753` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:765` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:771` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:780` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:782` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:782` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:799` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:800` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:808` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:815` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:824` parse boundary_kind="parse", field="parse", method="parse"
+- `1136-esm-registry_2.mjs:85` String boundary_kind="coerce", field="String", method="String"
+- `1136-esm-registry_2.mjs:96` parse boundary_kind="parse", field="parse", method="parse"
+- `1384-esm-client_6.mjs:170` String boundary_kind="coerce", field="String", method="String"
+- `1384-esm-client_6.mjs:179` String boundary_kind="coerce", field="String", method="String"
+- `1384-esm-client_6.mjs:192` String boundary_kind="coerce", field="String", method="String"
+- `1384-esm-client_6.mjs:236` parse boundary_kind="parse", field="parse", method="parse"
+- `1384-esm-client_6.mjs:266` String boundary_kind="coerce", field="String", method="String"
+- `1384-esm-client_6.mjs:354` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1384-esm-client_6.mjs:354` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `1384-esm-client_6.mjs:6` String boundary_kind="coerce", field="String", method="String"
+- `1727-esm-client_5.mjs:1024` String boundary_kind="coerce", field="String", method="String"
+- `1727-esm-client_5.mjs:1025` String boundary_kind="coerce", field="String", method="String"
+- `1727-esm-client_5.mjs:689` String boundary_kind="coerce", field="String", method="String"
+- `1727-esm-client_5.mjs:909` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `1727-esm-client_5.mjs:914` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `1727-esm-client_5.mjs:915` parse boundary_kind="parse", field="parse", method="parse"
+- `1870-esm-worker.mjs:100` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:105` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:11` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `1870-esm-worker.mjs:197` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:255` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:280` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:307` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:326` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:43` String boundary_kind="coerce", field="String", method="String"
+- `1870-esm-worker.mjs:92` String boundary_kind="coerce", field="String", method="String"
+- `1973-esm-client_4.mjs:431` String boundary_kind="coerce", field="String", method="String"
+- `1973-esm-client_4.mjs:616` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `1973-esm-client_4.mjs:621` parseFloat boundary_kind="coerce", field="parseFloat", method="parseFloat"
+- `1973-esm-client_4.mjs:622` parse boundary_kind="parse", field="parse", method="parse"
+- `1973-esm-client_4.mjs:682` String boundary_kind="coerce", field="String", method="String"
+- `1973-esm-client_4.mjs:683` String boundary_kind="coerce", field="String", method="String"
+- `2203-esm-usage.mjs:30` parse boundary_kind="parse", field="parse", method="parse"
+- `2212-esm-aside_image_generation.mjs:14` parse boundary_kind="parse", field="parse", method="parse"
+- `2231-esm-bootstrap_1.mjs:63` parse boundary_kind="parse", field="parse", method="parse"
+- `2231-esm-bootstrap_1.mjs:63` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2235-esm-client_3.mjs:101` String boundary_kind="coerce", field="String", method="String"
+- `2235-esm-client_3.mjs:105` String boundary_kind="coerce", field="String", method="String"
+- `2235-esm-client_3.mjs:111` parse boundary_kind="parse", field="parse", method="parse"
+- `2235-esm-client_3.mjs:127` String boundary_kind="coerce", field="String", method="String"
+- `2235-esm-client_3.mjs:16` parse boundary_kind="parse", field="parse", method="parse"
+- `2239-esm-metadata.mjs:69` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2239-esm-metadata.mjs:92` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2241-esm-current_user.mjs:124` String boundary_kind="coerce", field="String", method="String"
+- `2241-esm-current_user.mjs:158` String boundary_kind="coerce", field="String", method="String"
+- `2241-esm-current_user.mjs:164` String boundary_kind="coerce", field="String", method="String"
+- `2241-esm-current_user.mjs:68` parse boundary_kind="parse", field="parse", method="parse"
+- `2241-esm-current_user.mjs:79` String boundary_kind="coerce", field="String", method="String"
+- `2241-esm-current_user.mjs:82` String boundary_kind="coerce", field="String", method="String"
+- `2241-esm-current_user.mjs:88` String boundary_kind="coerce", field="String", method="String"
+- `2252-esm-sync_1.mjs:123` parse boundary_kind="parse", field="parse", method="parse"
+- `2252-esm-sync_1.mjs:58` parse boundary_kind="parse", field="parse", method="parse"
+- `2253-esm-entities.mjs:19` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `2253-esm-entities.mjs:34` parse boundary_kind="parse", field="parse", method="parse"
+- `2258-esm-history_sync.mjs:17` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2258-esm-history_sync.mjs:17` parse boundary_kind="parse", field="parse", method="parse"
+- `2258-esm-history_sync.mjs:24` parse boundary_kind="parse", field="parse", method="parse"
+- `2258-esm-history_sync.mjs:52` parse boundary_kind="parse", field="parse", method="parse"
+- `2261-esm-loop.mjs:328` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `2286-esm-client_2.mjs:248` String boundary_kind="coerce", field="String", method="String"
+- `2286-esm-client_2.mjs:292` String boundary_kind="coerce", field="String", method="String"
+- `2348-esm-telemetry.mjs:24` String boundary_kind="coerce", field="String", method="String"
+- `2410-esm-state.mjs:11` Number boundary_kind="coerce", field="Number", method="Number"
+- `2410-esm-state.mjs:12` Number boundary_kind="coerce", field="Number", method="Number"
+- `2410-esm-state.mjs:13` Number boundary_kind="coerce", field="Number", method="Number"
+- `2410-esm-state.mjs:9` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3746-esm-settings__2.mjs:17` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `3746-esm-settings__2.mjs:29` parse boundary_kind="parse", field="parse", method="parse"
+- `3746-esm-settings__2.mjs:39` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3746-esm-settings__2.mjs:58` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3746-esm-settings__2.mjs:70` parse boundary_kind="parse", field="parse", method="parse"
+- `3754-esm-client__2.mjs:103` safeParse boundary_kind="parse", field="safeParse", method="safeParse"
+- `3754-esm-client__2.mjs:103` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3754-esm-client__2.mjs:116` String boundary_kind="coerce", field="String", method="String"
+- `3754-esm-client__2.mjs:143` String boundary_kind="coerce", field="String", method="String"
+- `3754-esm-client__2.mjs:147` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:176` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:178` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:184` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:197` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:204` parse boundary_kind="parse", field="parse", method="parse"
+- `3760-esm-sync.mjs:261` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:266` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:267` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:338` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:43` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:448` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:452` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:461` parse boundary_kind="parse", field="parse", method="parse"
+- `3760-esm-sync.mjs:56` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:577` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:582` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:583` Number boundary_kind="coerce", field="Number", method="Number"
+- `3760-esm-sync.mjs:584` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:586` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:613` parse boundary_kind="parse", field="parse", method="parse"
+- `3760-esm-sync.mjs:616` parse boundary_kind="parse", field="parse", method="parse"
+- `3760-esm-sync.mjs:679` parse boundary_kind="parse", field="parse", method="parse"
+- `3760-esm-sync.mjs:680` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:681` Number boundary_kind="coerce", field="Number", method="Number"
+- `3760-esm-sync.mjs:682` String boundary_kind="coerce", field="String", method="String"
+- `3760-esm-sync.mjs:829` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:830` JSON.parse boundary_kind="parse", field="JSON.parse", method="JSON.parse"
+- `3760-esm-sync.mjs:944` String boundary_kind="coerce", field="String", method="String"
+
+## config-source (1)
+
+- `0392-esm-client_7.mjs:461` POSTHOG_CAPTURE_MODE key="POSTHOG_CAPTURE_MODE", source_kind="environment"
+
+## event (35)
+
+- `0138-cjs-client_1.mjs` drain event_name="drain"
+- `0138-cjs-client_1.mjs` error event_name="error"
+- `0138-cjs-client_1.mjs` event event_name="connect"
+- `0138-cjs-client_1.mjs` event event_name="connectionError"
+- `0392-esm-client_7.mjs` error event_name="error"
+- `0392-esm-client_7.mjs` event event_name="localEvaluationFlagsLoaded"
+- `0392-esm-client_7.mjs` flush event_name="flush"
+- `0392-esm-client_7.mjs:270` None
+- `0392-esm-client_7.mjs:275` None
+- `0392-esm-client_7.mjs:282` None
+- `1136-esm-registry_2.mjs` event event_name="profile-binding:rotated"
+- `1384-esm-client_6.mjs` event event_name="disconnected"
+- `1384-esm-client_6.mjs:207` None
+- `1384-esm-client_6.mjs:314` None
+- `1384-esm-client_6.mjs:408` None
+- `2252-esm-sync_1.mjs` event event_name="routine:changed"
+- `2261-esm-loop.mjs` event event_name="connected"
+- `2261-esm-loop.mjs` event event_name="reconnected"
+- `2261-esm-loop.mjs` event event_name="change"
+- `2261-esm-loop.mjs` event event_name="unlink"
+- `2261-esm-loop.mjs` add event_name="add"
+- `2944-cjs-client.mjs` event event_name="connect"
+- `2944-cjs-client.mjs` event event_name="connectionError"
+- `2944-cjs-client.mjs` error event_name="error"
+- `2944-cjs-client.mjs` drain event_name="drain"
+
+## listener (13)
+
+- `0138-cjs-client_1.mjs:263` once:connect event_name="connect", method="once"
+- `0138-cjs-client_1.mjs:333` on:error event_name="error", method="on"
+- `0138-cjs-client_1.mjs:339` on:error event_name="error", method="on"
+- `0392-esm-client_7.mjs:810` on:listener event_name="localEvaluationFlagsLoaded", method="on"
+- `1384-esm-client_6.mjs:207` on method="on"
+- `2261-esm-loop.mjs:110` on:listener event_name="connected", method="on"
+- `2261-esm-loop.mjs:111` on:listener event_name="reconnected", method="on"
+- `2261-esm-loop.mjs:387` on:change event_name="change", method="on"
+- `2261-esm-loop.mjs:387` on:add event_name="add", method="on"
+- `2261-esm-loop.mjs:387` on:unlink event_name="unlink", method="on"
+- `2944-cjs-client.mjs:195` once:connect event_name="connect", method="once"
+- `2944-cjs-client.mjs:274` on:error event_name="error", method="on"
+- `2944-cjs-client.mjs:281` on:error event_name="error", method="on"
+
+## request (11)
+
+- `0392-esm-client_7.mjs:394` fetch method="fetch", operation_kind="request"
+- `0416-esm-http_security.mjs:13` fetch method="fetch", operation_kind="request"
+- `1384-esm-client_6.mjs:232` fetch method="fetch", operation_kind="request"
+- `1384-esm-client_6.mjs:273` WebSocket method="WebSocket", operation_kind="request"
+- `2203-esm-usage.mjs:8` fetch method="fetch", operation_kind="request"
+- `2241-esm-current_user.mjs:53` fetch method="fetch", operation_kind="request"
+- `2687-esm-client_1__2.mjs:364` fetch method="fetch", operation_kind="request"
+- `2687-esm-client_1__2.mjs:368` fetch method="fetch", operation_kind="request"
+- `2687-esm-client_1__2.mjs:9` fetch method="fetch", operation_kind="request"
+- `3754-esm-client__2.mjs:88` WebSocket method="WebSocket", operation_kind="request"
+
+## response (7)
+
+- `1384-esm-client_6.mjs:236` json method="json", operation_kind="response-consumer"
+- `2203-esm-usage.mjs:12` json method="json", operation_kind="response-consumer"
+- `2203-esm-usage.mjs:13` text method="text", operation_kind="response-consumer"
+- `2241-esm-current_user.mjs:59` json method="json", operation_kind="response-consumer"
+- `2687-esm-client_1__2.mjs:10` json method="json", operation_kind="response-consumer"
+- `2687-esm-client_1__2.mjs:12` json method="json", operation_kind="response-consumer"
+- `2687-esm-client_1__2.mjs:373` arrayBuffer method="arrayBuffer", operation_kind="response-consumer"
+
+## timer (19)
+
+- `0392-esm-client_7.mjs:807` setTimeout method="setTimeout"
+- `1260-esm-worker_1.mjs:125` setTimeout method="setTimeout"
+- `1384-esm-client_6.mjs:169` setTimeout method="setTimeout"
+- `1384-esm-client_6.mjs:339` setTimeout method="setTimeout"
+- `1727-esm-client_5.mjs:526` setTimeout method="setTimeout"
+- `1727-esm-client_5.mjs:882` setTimeout method="setTimeout"
+- `1870-esm-worker.mjs:28` setTimeout method="setTimeout"
+- `1870-esm-worker.mjs:62` setTimeout method="setTimeout"
+- `1973-esm-client_4.mjs:553` setTimeout method="setTimeout"
+- `2261-esm-loop.mjs:109` setInterval method="setInterval"
+- `2261-esm-loop.mjs:122` setTimeout method="setTimeout"
+- `2261-esm-loop.mjs:91` setInterval method="setInterval"
+- `2286-esm-client_2.mjs:352` setTimeout method="setTimeout"
+- `3754-esm-client__2.mjs:124` setTimeout method="setTimeout"
+- `3754-esm-client__2.mjs:128` setInterval delay_milliseconds=25000, method="setInterval"
+- `3754-esm-client__2.mjs:46` setTimeout method="setTimeout"
+- `3754-esm-client__2.mjs:80` setTimeout delay_milliseconds=30000, method="setTimeout"
+- `3760-esm-sync.mjs:1264` setTimeout method="setTimeout"
+- `3760-esm-sync.mjs:1285` setTimeout method="setTimeout"
+
+## application-graph endpoints (58)
+
+- candidate collection (confidence low)
+- candidate resources/read (confidence low)
+- candidate saveTransactionsFanout (confidence low)
+- literal partial {'start': {'line': 13, 'column': 17}, 'end': {'line': 13, 'column': 57}} dn (confidence exact)
+- candidate retry-after (confidence low)
+- literal partial {'start': {'line': 364, 'column': 25}, 'end': {'line': 364, 'column': 76}} dn (confidence exact)
+- candidate /organization/usage/completions (confidence low)
+- candidate retry-after-ms (confidence low)
+- candidate searchPagesWithParent (confidence low)
+- candidate authorization (confidence low)
+- candidate routineDeviceId (confidence low)
+- candidate block (confidence low)
+- candidate authorization (confidence low)
+- literal partial {'start': {'line': 273, 'column': 90}, 'end': {'line': 273, 'column': 107}} ti (confidence exact)
+- literal partial {'start': {'line': 368, 'column': 25}, 'end': {'line': 368, 'column': 96}} dn (confidence exact)
+- candidate experimental (confidence low)
+- candidate discussion (confidence low)
+- candidate Authorization (confidence low)
+- candidate /organization/usage/moderations (confidence low)
+- candidate /organization/usage/audio_transcriptions (confidence low)
+- candidate api-key (confidence low)
+- candidate cookie (confidence low)
+- candidate experimental (confidence low)
+- candidate /organization/usage/code_interpreter_sessions (confidence low)
+- candidate analytics (confidence low)
+- candidate /organization/costs (confidence low)
+- literal partial {'start': {'line': 273, 'column': 53}, 'end': {'line': 273, 'column': 87}} ti (confidence exact)
+- candidate search (confidence low)
+- candidate notion_user (confidence low)
+- literal partial {'start': {'line': 88, 'column': 21}, 'end': {'line': 88, 'column': 73}} ii (confidence exact)
+- candidate space (confidence low)
+- candidate /organization/usage/audio_speeches (confidence low)
+- candidate timezone (confidence low)
+- candidate cookie (confidence low)
+- candidate /organization/usage/images (confidence low)
+- literal partial {'start': {'line': 9, 'column': 19}, 'end': {'line': 9, 'column': 87}} ni (confidence exact)
+- candidate collection_id (confidence low)
+- candidate /organization/usage/vector_stores (confidence low)
+- candidate anthropic-beta (confidence low)
+- candidate content-type (confidence low)
+- candidate loadUserContent (confidence low)
+- candidate getPublicSpaceData (confidence low)
+- candidate /organization/usage/file_search_calls (confidence low)
+- candidate collection_view (confidence low)
+- literal partial {'start': {'line': 53, 'column': 19}, 'end': {'line': 58, 'column': 8}} new URL(Xn, `${ASIDE_API_BASE_URL}/`).toString() (confidence exact)
+- literal partial {'start': {'line': 232, 'column': 23}, 'end': {'line': 232, 'column': 49}} dn (confidence exact)
+- candidate x-api-key (confidence low)
+- candidate retry-after-ms (confidence low)
+- candidate /organization/usage/web_search_calls (confidence low)
+- candidate tools/call (confidence low)
+- literal partial {'start': {'line': 8, 'column': 19}, 'end': {'line': 11, 'column': 6}} OPENAI_CODEX_USAGE_URL (confidence exact)
+- candidate ping (confidence low)
+- literal partial {'start': {'line': 394, 'column': 67}, 'end': {'line': 394, 'column': 80}} dn (confidence exact)
+- candidate retry-after (confidence low)
+- candidate /organization/usage/embeddings (confidence low)
+- candidate view_ids (confidence low)
+- candidate getSpaces (confidence low)
+- candidate content-type (confidence low)

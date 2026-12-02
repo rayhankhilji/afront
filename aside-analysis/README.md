@@ -4,6 +4,8 @@ Target: **Aside Browser 1.0.1125.1** for macOS arm64 (components 1.26.1124.1745)
 
 Method: static analysis only. Nothing from Aside was executed, signed into, or sent network traffic. The tools were REA (this repository, `node scripts/rea.mjs`), two small helpers written for this job (`tools/udif.py` decodes the LZMA DMG and `tools/pak.py` unpacks Chromium `.pak` files), 7-Zip for APFS, prettier, `strings`, and a lot of reading. Six parallel agents (4 Sonnet, 2 Haiku) did the deep dives. Their full reports, with `file:line` evidence lists, are in [`findings/`](findings/). The orchestrator re-checked every headline claim below against the source before including it.
 
+**Round 2** split the whole app into pieces small enough for REA and fed it the parts the download lacked: the `aside` CLI and the memory-engine catalog. Eight more agents (5 Sonnet, 3 Haiku) then wrote per-component dossiers. [Section 10](#10-round-2-the-whole-app-piece-by-piece) summarises them, and it supersedes earlier sections where the two disagree.
+
 Labels:
 - **CONFIRMED**: code or binary content was seen doing it.
 - **INFERRED**: strongly suggested by names or strings, but not proven.
@@ -63,7 +65,7 @@ Aside Daemon (Node SEA)  ── pi-agent-core loop ──►  LLM (Aside models 
 | Routines (recurring work) | RRULE schedules in `state.db` and a `setInterval` scheduler; each run is a fresh headless session where approval prompts are auto-denied. "Cloud" routines go through `api.aside.com/routines`. Free plan: 3 routines. | CONFIRMED |
 | Routine *suggestions* (changelog v1.26.604) | Not found anywhere in this build (UI or daemon), apart from a legacy `suggestion_reason` DB column. | NOT FOUND (removed or server-side) |
 | Side panel, Ask AI, split tabs, mini popup, tab search, translate, adblock | All present. Translate uses Chrome's on-device `Translator` API. Adblock is a native `components/aside_adblock` with the `chrome://aside-adblock` page. Split tabs are Chromium's own Split View. | CONFIRMED |
-| CLI / MCP / REPL | The daemon provides the loopback API and the QuickJS REPL. The `aside` CLI and the `aside mcp` server are a **separate binary** (installed from `releases.aside.com/install.sh`) that is not in the app, so the MCP tool list could not be read. | PARTLY CONFIRMED |
+| CLI / MCP / REPL | The daemon provides the loopback API and the QuickJS REPL. The `aside` CLI ships separately (`releases.aside.com/install.sh`), and `aside mcp` is a subcommand of it. The MCP server exposes `repl`, `browser_profiles`, `memory_search` and `exec`; with `--computer-use` it exposes `repl` only. See [§10.6](#106-cli-mcp-channels-routines). | CONFIRMED (round 2) |
 | Multi-device sync | Not a CRDT. Whole files go to `api.aside.com/drive/*` with ETags and a three-way merge. `credentials.json` and memory are uploaded with **no app-layer encryption**. The Chromium-sync key is escrowed server-side (`custody:"kms"`). | CONFIRMED |
 | Computer Use (#1 on Cua Driver Bench) | A Swift helper using AXUIElement, ScreenCaptureKit and CGEvent, driven by JSON-lines over stdio. The agent calls `computer.getApp("Slack").click(...)` in the REPL, and state is an accessibility-tree diff. It also does iMessage (AppleScript plus `chat.db`) and KakaoTalk (decrypts the local SQLCipher DB). | CONFIRMED (benchmark is MARKETING) |
 | "Agent that doesn't get blocked" | Uses your real profile, cookies and IP. Agent tabs are background and focus-emulated. Binary strings name Blink patches (`AsideAiTabsViewport`). A built-in LLM-vision **CAPTCHA solver** clicks, drags and reads text. Stealth patches themselves were not located. | MOSTLY CONFIRMED |
@@ -297,7 +299,7 @@ Full report: [`findings/05-native-layer.md`](findings/05-native-layer.md)
 
 - **Chromium 158.0.8127.90** (`SCMRevision c1ff4094…-refs/branch-heads/8127_36@{#34}`), built with Xcode 27.2.
 - **Aside source files** (~55 found): `aside_account_api.cc`, `aside_sync_*`, `aside_cookie_sync_service.cc`, `aside_daemon_launcher_mac.mm`, `aside_daemon_authorizer.cc`, `components/aside_adblock/*` (with a cosmetic-filter Mojo interface), `aside_posthog`, `aside_agent_tabs_button.cc`, `aside_mini_popup_controller.cc`, `webui/aside_importer/*` (Chromium, Firefox and Safari importers).
-- **"Aperitif"** is **not** a second engine. `libaperitif.dylib` is an 87 KB Chromium-derived Seatbelt sandbox shim exporting only `_AperitifCheckInitialized`. Four "Aside Helper (Aperitif …)" process variants link it, selected by the `kAperitifHelpers` feature flag. Their purpose was not established (INFERRED: an experimental sandboxed-helper launch path).
+- **"Aperitif"** is **not** Aside code. `libaperitif.dylib` is an 87 KB Seatbelt sandbox shim exporting only `_AperitifCheckInitialized`. Four "Aside Helper (Aperitif …)" process variants link it. Round 2 found that `kAperitifHelpers` and the `(Aperitif*)` helper suffixes come from stock Chromium 158's content-features list, so Aside only rebranded them ([`findings/10-browser-shell.md`](findings/10-browser-shell.md)).
 - **Signing and entitlements.**
   - Team **8CPD4K4TBB** ("At Inc."; the Windows signer is "AT YOUR SIDE INC", via Microsoft's ID-verified code-signing CA).
   - The main app has hardened runtime with library validation and **no App Sandbox**.
@@ -328,6 +330,15 @@ Full report: [`findings/05-native-layer.md`](findings/05-native-layer.md)
 6. **Ultrabrowse** is a prompt plus maximum thinking, not a distinct research system.
 7. **Routine suggestions** are advertised in the changelog but absent from this build.
 8. Benchmark numbers are self-run (Aside says so in its comparison posts). One post reports the Cua Driver run as 67/90 and another as 62/90.
+
+Added in round 2, with details in §10:
+
+9. **"Payment Use" is a stored setting that no code reads.** The settings schema defines `paymentUse.beforePaying` (`ask` / `auto-under` / `never`) and `autoApproveUnderUsd` (default $50). Besides the schema and the settings route that stores them, the only references are in the settings UI. No prompt, skill or tool gate reads them (`beforePaying` occurs once in the whole daemon). The same holds for `communication.beforeSending`.
+10. **Locking the vault does not revoke agent access.** The UI lock and the auto-lock timer do not wipe the in-memory key; only an explicit `lock()` or process exit does. `agentExpiresAt` is never given a deadline (`3747-esm-session.mjs`). Under the `always` policy, agents keep vault access while the UI shows "locked".
+11. **The agent can still see some secrets.** The Apple Passwords REPL helper (macOS 26+) returns plaintext passwords and OTPs to agent code, gated only by a PIN pairing, not by `agentAccessPolicy`.
+12. **Cookie sync has no app-layer encryption.** `encodeCookies` throws `"CSK cookie encryption is not implemented yet"` and uploads `{encryption:"none"}` to `PUT api.aside.com/drive/cookies`. This requires cloud mode plus `experimental.sync`, and only Google/YouTube, localhost and the Aside API host are excluded.
+13. **The terminal sandbox restricts files, not the network.** The Seatbelt profile has `(allow network-outbound)`, and the terminal tools never set a network mode.
+14. **`aside update` on macOS and Linux runs an unverified script.** It downloads `install.sh` and pipes it to `/bin/bash` with no checksum or signature check. The Windows path checks SHA-256 and Authenticode (`cli src/index.ts:440–518`).
 
 ---
 
@@ -372,11 +383,185 @@ python3 -I aside-analysis/tools/pak.py "app/.../Resources/aside_resources.pak" p
   - Full JS application analysis of both extensions: the Agent Manager pass covered 872 files, 611 tRPC endpoint nodes and 25 routes (`ev_ef2a7ba2…`).
   - Binary hardening, PE resources, imports and overlay, certificate parsing, and release-exposure audits (19 `.map` files under `Libraries/`, no `sourcesContent`).
 - **Limits hit:**
-  - The 13 MB daemon bundle exceeded REA's semantic-analysis limits (1 GiB heap, then the 524,288 alias-state cap, even in `structure-only` mode), so it was analysed by reading the pretty-printed source.
+  - In round 1, the 13 MB daemon bundle exceeded REA's semantic-analysis limits (1 GiB heap, then the 524,288 alias-state cap, even in `structure-only` mode). Round 2 fixed this by splitting it into modules (§10.1).
   - REA's DMG reader and its Mach-O, signature and plist readers require macOS. On Linux we substituted `udif.py` and small Python Mach-O / CodeDirectory parsers.
-  - The 260 MB framework exceeds REA's 64 MB hardening limit.
-- **Not available in the download:**
-  - the `aside` CLI / MCP binary (separate install);
+  - In round 1, the 260 MB framework exceeded REA's 64 MB hardening limit. In round 2, `inspect-binary-hardening`, `inspect-native-initializers` and `inspect-macho-function-starts` ran on it with `--max-file-bytes 300000000`.
+- **Still not available:**
   - the Windows native modules and sandbox helper;
-  - the runtime-downloaded memory engine;
+  - the `aside-memory` engine binary and the `bekko-a8m` model. Only their signed catalog was fetched.
   - anything server-side (`api.aside.com`).
+
+---
+
+## 10. Round 2: the whole app, piece by piece
+
+The first round treated the 13 MB daemon as the product. It is the AI brain, but Aside is a whole system: a Chromium fork, two component extensions, a Node daemon, native helpers, a separate CLI, a downloadable memory engine, and a cloud backend. Round 2 split each component into pieces REA can analyse. It also fetched the pieces the DMG lacked, then gave each component its own dossier.
+
+### 10.1 How the app was split for REA
+
+| Piece | How it was split | REA run | Result |
+|---|---|---|---|
+| Daemon `main.mjs` (13 MB, minified Rolldown) | [`tools/split-rolldown-bundle.mjs`](tools/split-rolldown-bundle.mjs) parses the bundle with oxc and cuts it at every `init_X = __esmMin(…)` and `require_X = __commonJSMin(…)` declarator. This gives **4,013 modules** (2,796 ESM, 1,215 CJS), named after Aside's original source files. [`tools/feature-map.mjs`](tools/feature-map.mjs) then groups first-party modules into 11 feature slices (749 modules). Each slice is pretty-printed into its own directory. | `analyze-javascript-application <slice-dir> --artifact-format directory` with complete semantics | All 11 slices passed in **8–75 s** each, with 0 parse failures. The whole bundle had failed. [`tools/rea-digest.py`](tools/rea-digest.py) condenses each Evidence bundle into requests, config sources, child processes, events, timers and boundaries with `file:line`: [`rea-digests/`](rea-digests/). Module map: [`structure/daemon-feature-modules.tsv`](structure/daemon-feature-modules.tsv), [`structure/daemon-all-modules.txt`](structure/daemon-all-modules.txt). |
+| `aside` CLI (new: 154 MB Linux SEA / 48 MB mac zip, fetched as data, never run) | `extract-artifact` (Node SEA) yields a 3 MB **unminified** bundle that keeps `// <source path>` comments. [`tools/split-by-path-comments.mjs`](tools/split-by-path-comments.mjs) recreates the **original monorepo source tree** (33 first-party files). | `analyze-javascript-application` on the tree | 33/33 files complete. Tree: [`structure/cli-monorepo-sources.txt`](structure/cli-monorepo-sources.txt). |
+| Agent Manager extension (985 assets) | Chunks were grouped per UI feature (17 dirs) by following HTML entry points and the `import()` graph. Vendor chunks (shiki, mermaid, elk, KaTeX, openpgp) were left out. | 17 runs, 0 parse failures | `rea-digests/agent-ui-*.md`. The tRPC contract was rebuilt by script: [`findings/11-agent-extension-ui.trpc-*.txt/json`](findings/). |
+| Vault extension | Split per entry point: background, popup, offscreen, content-runtime, page scripts. | 5 runs, 0 parse failures | [`findings/12-vault.md`](findings/12-vault.md) |
+| Chromium framework (248 MB Mach-O) | Strings with byte offsets were used to recover the **C++ source tree**: 9,322 source paths, 55 Aside files ([`structure/chromium-fork-aside-sources.txt`](structure/chromium-fork-aside-sources.txt)). Python walked the Mach-O sections. | hardening, initializers, function-starts (with a raised file limit); WebUI JS through `analyze-javascript-application` | [`findings/10-browser-shell.md`](findings/10-browser-shell.md) |
+| Memory engine catalog (new) | `releases.aside.com/dev-updater/models/catalog.json`, fetched as data | The signature was checked with openssl (RSA-4096, PKCS#1 v1.5, SHA-256) | [`findings/15-memory-context-data.md`](findings/15-memory-context-data.md) |
+
+### 10.2 Codebase structure (what Aside's repo looks like)
+
+- **A pnpm monorepo (pnpm store v11, built in a CI dir named `setup-pnpm`).**
+  - The CLI's paths show `apps/<cli>/src/{index,program,auth,session-host,launch-aside,model-spec}.ts` plus shared packages under `packages/common/{ai,utils,session-host,developers,cloud-agent,remote-control}` and `packages/native-helper-binding`. The `ai` package holds the realtime agent client: `pi-agent-realtime-client`, `agent-stream-protocol`, `stream-event-reducer` and `assistant-delta-assembler`.
+  - The pi library is consumed as **`@at-inc/pi-ai` 1.4.1**, Aside's own scoped fork of pi-ai.
+  - Other pinned versions:
+    - `@trpc/*` 11.29.4
+    - `@modelcontextprotocol/sdk` 1.32.2
+    - `zod` 4.6.7
+    - `typebox` 1.3.27
+    - `commander` 15.1.0
+    - `zustand` 5.1.0
+- **The daemon** is the same monorepo's server app. Its 4,013 module names are its file names: `agent_loop`, `compaction`, `seatbelt`, `captcha_solver`, `local_memory_manager`, `dk_manager`, `extension_bridge_server` and so on (see `structure/daemon-all-modules.txt`). Its building blocks are Hono, tRPC 11, drizzle-orm on `node:sqlite`, the pi agent stack (with its vendored provider SDKs), QuickJS-emscripten (the REPL), photon-rs WASM and libsodium.
+- **The Chromium fork** has 55 Aside-named C++ files across these areas:
+  - `chrome/browser/aside_posthog/` and `components/aside_posthog/`
+  - `component_updater/aside_daemon_*` (launch, watch, shutdown)
+  - `signin/aside_daemon_authorizer`
+  - `sync/aside_*` (5 services)
+  - `profiles/aside_*` (accounts reader, password gate, profile creation and copy)
+  - `extensions/api/aside_{account,browser_import,browser_preferences,omnibox}`
+  - `ui/views/frame/aside_*` (agent session tabs, tab switcher, sidebar hover, mini popup)
+  - `webui/aside_importer/*` (Chromium, Firefox)
+  - `components/aside_adblock/` (adblock-rust)
+  
+  It also patches stock files: `devtools_http_handler.cc` (secure CDP), the vertical tab strip, `multi_contents_view`, native PiP, and the Liquid Glass window bridge. `geist_font_registration_mac.mm` is the only Aside file without "aside" in its name.
+- **The UI** is one Rolldown/Vite React 19 SPA. `sidepanel.html`, `main.html` and `account-password.html` are byte-identical, and each surface is a TanStack Router route. Tailwind v4, Base UI and a TipTap-family editor. Analytics go through the daemon; the UI ships no PostHog or Sentry SDK.
+
+### 10.3 Build type and release pipeline
+
+| Component | Build | Version | Runtime/toolchain | Ships via |
+|---|---|---|---|---|
+| Browser | Chromium 158.0.8127.90 (branch 8127_36), stripped, Widevine VMP-signed | 1.0.1125.1 | V8 15.8.62.31, macOS SDK 27.2, Xcode 27B52 | Chromium `chrome/updater` with an `AsideSoftwareUpdate` Keystone shim; `browser-omaha.aside.com`. Crash reports go to `browser-crashpad.aside.com`. |
+| Daemon | Rolldown bundle, **minified**, Node SEA | 1.26.1124.1745 (`1.26.MMDD.HHMM`) | Node 26 | Chromium component updater (`aside_component_installer`) |
+| CLI | Rolldown bundle, **unminified**, Node SEA | 1.26.1126.1735 | Node v26.13.1 (both Linux and mac SEAs) | `releases.aside.com/cli/AsideCLI-<platform>-latest.{zip,tar.gz}`. Supports darwin and linux, arm64 and x64. |
+| Extensions | Rolldown/Vite, source maps uploaded to PostHog error tracking (19 `.map` files, no `sourcesContent`) | bundled with the app | React 19.3.1 | inside the framework |
+| Memory engine | native `aside-memory` runtime + `bekko-a8m.amem` (146,967,296 B, 384-dim) | catalog `sequence` 1795256052 | 10 runtime entries (5 legacy ONNX/DirectML, 5 v2) | `releases.aside.com/dev-updater/models/<compressedSha256>.zst`, RSA-signed catalog, codesign requirement Team 8CPD4K4TBB |
+
+Signing: Apple Team **8CPD4K4TBB** (macOS app and CLI). The Windows installer carries an Authenticode signature; the CLI's Windows updater checks the publisher subject and timestamp.
+
+### 10.4 Backend map (Aside-owned hosts across every component)
+
+| Host | Used by | Purpose (evidence in dossiers 10–17) |
+|---|---|---|
+| `api.aside.com` | daemon, CLI, both extensions | Main API. Paths include:<ul><li>models: `/ai/*` (Aside's own model service), `/ai/catalog/v2`, `/ai/model-catalog/v1/providers/{id}`</li><li>auth: `/auth/token/exchange` (Supabase IdP token in)</li><li>sync and drive: `/drive/*` (`credentials.json`, cookies, agent files), `/sync/history/*`, `/sync/key/*` (KMS-escrowed sync key), `/pwm/v1/security`</li><li>cloud and remote: `/cloud-agent/*` (incl. `/cloud-agent/sessions/<id>/vault-key`), `/remote/hosts/<id>/*`</li><li>other: `/stt/transcribe`, `/adblock/assets`, `/voc/session-feedback/upload`</li></ul> |
+| `browser-sync.asidehq.com` | Chromium C++ | Chromium Sync and the profile catalog (`/v1/profiles/*`), with the custom data type `ASIDE_WEBSITE_STORAGE` |
+| `browser-omaha.aside.com` / `browser-crashpad.aside.com` | Chromium C++ | Updates and crash reports |
+| `releases.aside.com` | daemon, CLI, UI | DMG and CLI downloads, `install.sh` / `install.ps1`, memory-engine catalog and assets |
+| `share.aside.com`, `status.aside.com`, `docs.aside.com`, `aside.com` | daemon, UI, C++ | Sharing, status page, help links, "what's new" |
+| `us.i.posthog.com` | daemon, C++ | Telemetry (C++ posts to `/batch/`). On by default with an opt-out. |
+| `radius.pi.dev` | daemon (vendored pi) | **pi's** gateway, not Aside's; it ships because the pi library is vendored |
+
+The loopback surface is the daemon on `127.0.0.1:21420`, or `:21421` for canary, and the CDP endpoint on `localhost:45103`. Both are guarded by a challenge-response handshake. The daemon signs `"Aside Daemon Auth v1\0"‖challenge` with an install key via `chrome.asideAccount.signDaemonAuthChallenge` or the CLI's native signer, yielding `AsideDaemonSessionToken`. The patched DevTools handler serves `/json/challenge` and then `POST /json/auth/session`, yielding `AsideSessionToken`.
+
+### 10.5 AI features, component by component (headline facts)
+
+- **Agent runtime** ([13](findings/13-agent-runtime.md)):
+  - **Prompts:** assembled per harness (v1, worker, orchestrator, coder) and rebuilt on every request. `# Working directory` is the prompt-cache split point.
+  - **Permissions:** hook-based, with precedence deny > approved > ask > allow. Headless runs and background sub-agents auto-deny "ask". `credentials`, `settings.json` and `state.db` are always denied.
+  - **Context management:** compaction at 85% of the window (floor 64k). Old tool results are cleared from 120k tokens, keeping the last 8. Per-result truncation applies over 40,960 B.
+  - **Sub-agents:** at most 8 active.
+  - **Workflow tool:** QuickJS 64 MiB, 32 agents, concurrency 4. It belongs to the mac-only experimental "Aside Code" harness, and "ultracode" is a prompt-only gate.
+  - **Prompt-injection wrapping:** applied only to models below version thresholds (e.g. GPT < 5.4, Claude < 4.6) and to mini/nano/haiku tiers.
+  - **Computer use:** two systems: browser `Cua` and native `computer.*`. The native one talks NDJSON to the Swift helper, which hard-refuses password fields, Secure Input and system shortcuts.
+- **Models and subscriptions** ([14](findings/14-models-accounts-backend.md)):
+  - **Aside's models:** served from `api.aside.com/ai/*`, with an hourly catalog overlay.
+  - **Subscription sign-in:** Aside runs its own OAuth flows using the public client IDs of Claude Code, Codex, Copilot (VS Code), Grok CLI and Kimi Code. It does not import tokens from local CLIs.
+  - **Claude subscriptions:** any `sk-ant-oat` token is sent as `claude-cli/2.1.307` with Claude Code's first system line and tool names. The `claude-code` provider additionally sends `claude-cli/2.1.290` plus an `x-anthropic-billing-header` fingerprint.
+  - **Plan bypass:** plan gates pass client-side for `@aside.com` and `@at.studio` emails.
+- **Memory and Context Awareness** ([15](findings/15-memory-context-data.md)):
+  - **Retrieval:** a dense-vector engine (`bekko-a8m`) runs as a stdio NDJSON child process: `--model … --store … serve`. Results are ranked 0.7 engine + 0.15 recency + 0.15 title overlap. Auto-recall uses threshold 0.45, max 4 hits and a 1.5 s timeout.
+  - **"Dreaming":** consolidation at session end, after ≥ 24 h **and** ≥ 5 sessions, or after 168 h.
+  - **Context Awareness:** off by default. When on, it stores ARIA snapshots, typed text and OCR. Event metadata is in plaintext in `ledger.db`, and blobs are AES-256-GCM. There is no built-in site denylist or incognito check.
+- **Browser automation and connectors** ([16](findings/16-browser-automation-connectors.md)):
+  - **Browser tool:** there is no action-enum tool. The model writes Playwright-style JS inside one `repl` tool (QuickJS WASM).
+  - **CAPTCHA solving:** uses fixed-geometry click and drag plus OCR by the user's chosen vision model, with no third-party solver.
+  - **Stealth:** none, because the agent uses your real profile.
+  - **Connectors:** they ride your browser cookies rather than OAuth:
+    - Notion private API v3
+    - LinkedIn Voyager
+    - X internal GraphQL
+    - Slack web tokens
+    - Gmail replayed `X-Gmail-BTAI` headers
+    - YouTube anonymous InnerTube
+  - **MCP client:** stdio and Streamable HTTP, protocol 2025-11-25, OAuth with DCR, PKCE S256 and RFC 8707.
+- **Extension UI** ([11](findings/11-agent-extension-ui.md)):
+  - **Daemon calls:** the UI and background call 286 tRPC paths, and all of them exist in the daemon.
+  - **Live updates:** no tRPC subscriptions. Updates arrive via `/ws/event-bus?pattern=…`, which invalidates the React Query cache.
+  - **Remote hosts:** a `host=remote:<id>|cloud` parameter reroutes the whole UI to `api.aside.com/cloud-agent` or `/remote/hosts`.
+  - **Remix:** a `chrome.userScripts` platform with up to 20 scripts, one host each, an `aside.prompt()` API, and on by default.
+  - **Shipped test routes:** `/artifact-test`, `/error-test` and `/liquid-glass-playground` ship in production.
+- **Vault** ([12](findings/12-vault.md)):
+  - **Key derivation:** Argon2id (t=3, 64 MiB; the stored `parallelism:4` is unused) → HKDF PMK → random root → X25519 keyset → per-vault XChaCha20-Poly1305. The same password also derives the Chromium sync key and the account verifier.
+  - **Server storage:** the server stores the password-wrapped root, which an attacker could attack offline.
+  - **Metadata:** `url_index` keeps full URLs in plaintext.
+  - **Post-quantum crypto:** ML-KEM-768 / ML-DSA-65 protect only the installation key, on macOS 26 with a Secure Enclave.
+- **Browser shell** ([10](findings/10-browser-shell.md)):
+  - **Extension APIs:** 8 private `chrome.aside*` namespaces, with full function and event lists (e.g. 28 `asideOmnibox` functions). Agent Manager holds all 9 private permissions; Vault holds `account` and `adblock`.
+  - **Agent tasks in the tab strip:** polls `/session/for-chrome/chats` and shows Approve/Deny/Review/Answer in a native `NSPopover`.
+  - **Adblock:** adblock-rust with EasyList, the uBlock lists and EasyPrivacy by default.
+  - **Account file:** Chromium reads `~/.aside/accounts.json` directly.
+
+### 10.6 CLI, MCP, channels, routines
+
+From [17](findings/17-cli-remote-build.md):
+- **`aside mcp`** is a subcommand of the CLI.
+  - **Tools:** `repl`, `browser_profiles`, `memory_search` and `exec`; with `--computer-use`, `repl` only.
+  - **Login tokens:** the CLI keeps access and refresh tokens in plaintext in `~/.aside/cli/auth.json` (mode 0600).
+- **Allowlists:** remote control may call 31 tRPC procedures and 4 WebSocket patterns; cloud agents may call 26 procedures.
+- **Channels:**
+  - **Adapters:** Discord (discord.js 14.28.1), Slack (`@slack/socket-mode` 2.0.7) and Telegram (long polling).
+  - **Pairing:** an owner-approval pairing flow.
+  - **Voice:** only Telegram voice notes are transcribed, via `POST /stt/transcribe`.
+  - **iMessage and KakaoTalk:** REPL helpers only, not channels.
+- **Routines:**
+  - **Storage:** a SQLite table with `cron` or `heartbeat` kinds and RRULE validation.
+  - **Memory:** per-routine `memory/routines/<id>/MEMORY.md`.
+  - **Prompt context:** the prompt carries the last 3 runs plus that memory.
+
+### 10.7 Corrections to rounds 1 and earlier
+
+| Earlier claim | Round-2 finding |
+|---|---|
+| `aside mcp` is a separate binary | It is a subcommand of the `aside` CLI (§10.6). |
+| `CRISP-LICENSE.txt` = the Crisp chat widget | It is the MIT licence of a "Crisp sound patch" by Raphael Salaja (the notification sounds). There is no Crisp SDK. |
+| `--aside-daemon` switch launches the daemon | No such switch. The daemon is launched via NSWorkspace, health-checked at `/health`, and stopped with `POST /shutdown` plus force-kill. |
+| 44 `aside.*` prefs | 47 distinct `aside.*` strings: 41 prefs, 3 IPC message names and 3 install names. |
+| `workflow`, `bg_*`, `rg`, `memory_read/write` are agent tools | They are tools of the experimental mac-only "Aside Code" coder harness; the v1 browser agent doesn't have them. |
+| `password_input`, `is_capture_allowed`, `external_password_managers` are vault internals | `password_input` types an *external* manager's unlock password via CDP. `is_capture_allowed` is the memory/Context-Awareness gate. `external_password_managers` is not an importer. |
+| `bot_detection`, `user_agent_utils` = anti-bot evasion | `bot_detection` is PostHog's analytics bot classifier, and `user_agent_utils` is an empty stub. There is no stealth layer. |
+| Vite for the extensions | The chunks carry Rolldown markers; the Vite version is unconfirmed. |
+| "Aperitif" = an Aside sandbox experiment | Stock Chromium 158 helper naming. |
+| `outbox`, `worker`, `merge` are sync code | They are unrelated modules; sync lives in `sync`, `history_sync`, `envelope` and `entities`. |
+
+### 10.8 Reproducing round 2
+
+```bash
+node aside-analysis/tools/split-rolldown-bundle.mjs daemon-sea/__node_sea__/main.mjs split/daemon
+```
+```bash
+node aside-analysis/tools/feature-map.mjs split/daemon features
+```
+```bash
+node scripts/rea.mjs analyze-javascript-application featdirs/vault-passwords --artifact-format directory --detail summary --evidence_output vault.evidence.json --json
+```
+```bash
+python3 -I aside-analysis/tools/rea-digest.py vault.evidence.json vault-digest.md
+```
+```bash
+node scripts/rea.mjs extract-artifact cli/lx/aside --output-root "$PWD/cli-sea" --detail summary --evidence_output cli.evidence.json --json
+```
+```bash
+node aside-analysis/tools/split-by-path-comments.mjs cli-sea/__node_sea__/main.mjs split/cli-src --first-party-only
+```
+
+The `featdirs/<feature>/` inputs are copies of the modules listed in `features/<feature>.json`, pretty-printed with prettier so REA's line numbers are readable.
+
+In the round-2 dossiers, `$S/…` paths refer to the analysis scratch directory. The split modules, Evidence bundles and downloads are kept out of Git because they are large and/or vendor binaries; the commands above regenerate them. Citations such as `FB/1383` or `2349:70` point to split module `NNNN-*.mjs` and a line in its pretty-printed copy.
